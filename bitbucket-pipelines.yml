@@ -1,0 +1,12 @@
+image: atlassian/default-image:3
+
+pipelines:
+  branches:
+    develop:
+      - step:
+          name: Build and Deploy to DEV
+          deployment: development
+          script:
+            - echo "$SSH_PRIVATE_KEY" | base64 --decode > dev.pem
+            - chmod 600 dev.pem
+            - ssh -o BatchMode=yes -i dev.pem "$DEPLOY_USER@$DEPLOY_HOST" "bash /opt/main/.galloptech.net/deploy.sh"

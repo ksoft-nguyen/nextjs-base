@@ -1,0 +1,94 @@
+@import "tailwindcss";
+*{ font-family: 'Inter', sans-serif !important;}
+body {
+  margin: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  /* --primaryColor: #012643; */
+  --primaryColor: #ffe3b8;
+  --primaryColor32: #c0d7fc;
+  --primaryColor50: #EBF3FE;
+  --primaryColor100: #C2D8FC;
+  --primaryColor300: #7cabf9;
+  --primaryColor500: #3B82F6;
+  --primaryColor600: #3676E0;
+  --primaryColor700: #2A5CAF;
+  --secondaryColor500: #F77138;
+  --secondaryColor50: #F9FAFB;
+  --secondColor: #FFFFFF;
+  --thirdColor: #D9D9D9;
+  --sematicColor:#1677FF;
+  --sematicSuccessColor: #389E0D;
+  --sematicSuccessColor500: #31A168;
+  --sematicPrimaryColor:#002C8C;
+  --sematicErrorColor: #D9363E;
+  --sematicErrorColor500: #FF5454;
+  --sematicErrorColor100: #FFCACA;
+  --sematicWarningColor700: #AE8008;
+  --sematicWarningColor: #F5B40B;
+  --sematicWarningColorCus: #f1af07;
+  --sematicInfoColor: #0958D9;
+  --tealColor700: #218779;
+  --cyanColor: #006D75;
+  --textBlack: #000000;
+  --textBlack16: #00000029;
+  --textBlack2: #F5F5F5;
+  --textBlack4: #0000000A;
+  --textBlack8: #F0F0F0;
+  --textBlack80: #333333;
+  --textBlack12: #0000001F;
+  --textBlack56: #6C6C6C;
+  --textBlack24: #0000003D;
+  --textBlack1E:#1E1E1E;
+  --textWhite: #FFFFFF;
+  --textWhite12:#FFFFFF1F;
+  --textGray: #898989;
+  --textGray50: rgba(137, 137, 137, 0.5);
+  --bgWhite50: #FFFFFF80;
+  --bgWhite85: rgba(255, 255, 255, 0.85);
+  --textWhite1:#D6DADD;
+  --bgGrey: #F4F5F7;
+  --greyTextColor: #585858;
+  --bgGreyEy: #F4F5F7;
+  --bgGreyColor: #EDEDED;
+  --bgBlackOpacity : #0000000A;
+  --bgBlackOpacity5: #00000005;
+  --bgRed50: #FFEEEE;
+  --bgGreyColor1:#bbbbbb;
+  --bgGreyColor2:#f4f5f7;
+  --bgGreyColor3:#eaebed;
+  --bgGreyColor4:#00192C0A;
+  --bgGreyColor5:#fbfbfb;
+  --bgBlack24: #BEBEBE;
+  --opacityTextColor: #00192C;
+  --textWhite8: #FFFFFF14;
+  --textWhite56: #FFFFFF8F;
+  --textBlack56:#0000008F;
+  --textBlack8: #00000014;
+  --textBlack2: #00000005;
+  --hoverColor: #012643CC;
+  --colorRed50: #FFEEEE;
+  --colorRed:#FF4D4F;
+  --colorRed1:#FF7875;
+  --blueColor1:#0B82DC;
+  --borderColor: #EBEBEB;
+  --dataColor: #2EBEAA;
+  --highlightColor: #ffc069;
+  --bgGoldColor: #FFB521;
+  --bgGoldColor1: #FFC124;
+  --bgGoldColor2: #FFE9C3;
+  --bgSilverColor: #B8B8B8;
+  --bgSilverColor1: #666666;
+  --bgSilverColor2: #D7D7D7;
+  --bgOrangeColor: #FF823E;
+  --bgOrangeColor1: #ffd2ba;
+  --bgOrangeColor2: #fd7c36;
+  --KeyColor01: #F78248;
+  --KeyColor02: #F8C4AD;
+  --KeyColor03: #FFE0B1;
+  --textOpacity32: #adb5bc
+}

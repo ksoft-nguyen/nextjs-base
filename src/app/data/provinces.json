@@ -1,0 +1,506 @@
+[
+  {
+    "id": "0f8433a9-b717-4ec5-affa-63e2c600d70e",
+    "name": "Thành phố Hà Nội",
+    "code": "1",
+    "codeName": "thanh_pho_ha_noi",
+    "divisionType": "tỉnh",
+    "phoneCode": "24"
+  },
+  {
+    "id": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb",
+    "name": "Tỉnh Hà Giang",
+    "code": "2",
+    "codeName": "tinh_ha_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "219"
+  },
+  {
+    "id": "ea4fc802-cc74-4aee-ad45-925521dbcdf1",
+    "name": "Tỉnh Cao Bằng",
+    "code": "4",
+    "codeName": "tinh_cao_bang",
+    "divisionType": "tỉnh",
+    "phoneCode": "206"
+  },
+  {
+    "id": "742ccbf4-5b71-4c4e-968c-32bc6758127d",
+    "name": "Tỉnh Bắc Kạn",
+    "code": "6",
+    "codeName": "tinh_bac_kan",
+    "divisionType": "tỉnh",
+    "phoneCode": "209"
+  },
+  {
+    "id": "a8681682-b902-49cc-9b65-f67c1462218a",
+    "name": "Tỉnh Tuyên Quang",
+    "code": "8",
+    "codeName": "tinh_tuyen_quang",
+    "divisionType": "tỉnh",
+    "phoneCode": "207"
+  },
+  {
+    "id": "b8eb86f7-df23-453a-9d7f-6b3281ed2969",
+    "name": "Tỉnh Lào Cai",
+    "code": "10",
+    "codeName": "tinh_lao_cai",
+    "divisionType": "tỉnh",
+    "phoneCode": "214"
+  },
+  {
+    "id": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6",
+    "name": "Tỉnh Điện Biên",
+    "code": "11",
+    "codeName": "tinh_dien_bien",
+    "divisionType": "tỉnh",
+    "phoneCode": "215"
+  },
+  {
+    "id": "f10187ab-7211-414a-bfa1-6917f8b5c7a5",
+    "name": "Tỉnh Lai Châu",
+    "code": "12",
+    "codeName": "tinh_lai_chau",
+    "divisionType": "tỉnh",
+    "phoneCode": "213"
+  },
+  {
+    "id": "019563d8-9ca6-4925-84a7-9c368d920e47",
+    "name": "Tỉnh Sơn La",
+    "code": "14",
+    "codeName": "tinh_son_la",
+    "divisionType": "tỉnh",
+    "phoneCode": "212"
+  },
+  {
+    "id": "88cfba1b-1704-4118-8593-74610535c848",
+    "name": "Tỉnh Yên Bái",
+    "code": "15",
+    "codeName": "tinh_yen_bai",
+    "divisionType": "tỉnh",
+    "phoneCode": "216"
+  },
+  {
+    "id": "5349e880-9901-40a9-b8d8-c9a053273f1b",
+    "name": "Tỉnh Hoà Bình",
+    "code": "17",
+    "codeName": "tinh_hoa_binh",
+    "divisionType": "tỉnh",
+    "phoneCode": "218"
+  },
+  {
+    "id": "071c23fe-5652-4d6b-bee2-092f120d6937",
+    "name": "Tỉnh Thái Nguyên",
+    "code": "19",
+    "codeName": "tinh_thai_nguyen",
+    "divisionType": "tỉnh",
+    "phoneCode": "208"
+  },
+  {
+    "id": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f",
+    "name": "Tỉnh Lạng Sơn",
+    "code": "20",
+    "codeName": "tinh_lang_son",
+    "divisionType": "tỉnh",
+    "phoneCode": "205"
+  },
+  {
+    "id": "14583001-db16-4bbd-bde1-4292fb1857d5",
+    "name": "Tỉnh Quảng Ninh",
+    "code": "22",
+    "codeName": "tinh_quang_ninh",
+    "divisionType": "tỉnh",
+    "phoneCode": "203"
+  },
+  {
+    "id": "c965ff97-4504-4d57-8b6c-162013aa160d",
+    "name": "Tỉnh Bắc Giang",
+    "code": "24",
+    "codeName": "tinh_bac_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "204"
+  },
+  {
+    "id": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a",
+    "name": "Tỉnh Phú Thọ",
+    "code": "25",
+    "codeName": "tinh_phu_tho",
+    "divisionType": "tỉnh",
+    "phoneCode": "210"
+  },
+  {
+    "id": "c8be5f48-d37d-4855-8a52-e53e63e4a525",
+    "name": "Tỉnh Vĩnh Phúc",
+    "code": "26",
+    "codeName": "tinh_vinh_phuc",
+    "divisionType": "tỉnh",
+    "phoneCode": "211"
+  },
+  {
+    "id": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5",
+    "name": "Tỉnh Bắc Ninh",
+    "code": "27",
+    "codeName": "tinh_bac_ninh",
+    "divisionType": "tỉnh",
+    "phoneCode": "222"
+  },
+  {
+    "id": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a",
+    "name": "Tỉnh Hải Dương",
+    "code": "30",
+    "codeName": "tinh_hai_duong",
+    "divisionType": "tỉnh",
+    "phoneCode": "220"
+  },
+  {
+    "id": "600690b8-aa7f-4faa-8e3c-1dd76c556185",
+    "name": "Thành phố Hải Phòng",
+    "code": "31",
+    "codeName": "thanh_pho_hai_phong",
+    "divisionType": "tỉnh",
+    "phoneCode": "225"
+  },
+  {
+    "id": "2e63651a-3541-4f95-af47-5efc19739246",
+    "name": "Tỉnh Hưng Yên",
+    "code": "33",
+    "codeName": "tinh_hung_yen",
+    "divisionType": "tỉnh",
+    "phoneCode": "221"
+  },
+  {
+    "id": "396fc258-63f5-45fd-abf4-f80a855501e7",
+    "name": "Tỉnh Thái Bình",
+    "code": "34",
+    "codeName": "tinh_thai_binh",
+    "divisionType": "tỉnh",
+    "phoneCode": "227"
+  },
+  {
+    "id": "35ad5576-2897-4f31-aac6-c5e00b83c19a",
+    "name": "Tỉnh Hà Nam",
+    "code": "35",
+    "codeName": "tinh_ha_nam",
+    "divisionType": "tỉnh",
+    "phoneCode": "226"
+  },
+  {
+    "id": "95a9c000-a88e-4bb3-bc7a-8e77ac962057",
+    "name": "Tỉnh Nam Định",
+    "code": "36",
+    "codeName": "tinh_nam_dinh",
+    "divisionType": "tỉnh",
+    "phoneCode": "228"
+  },
+  {
+    "id": "549a8804-12bc-4fb6-93bc-5de97d118897",
+    "name": "Tỉnh Ninh Bình",
+    "code": "37",
+    "codeName": "tinh_ninh_binh",
+    "divisionType": "tỉnh",
+    "phoneCode": "229"
+  },
+  {
+    "id": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68",
+    "name": "Tỉnh Thanh Hóa",
+    "code": "38",
+    "codeName": "tinh_thanh_hoa",
+    "divisionType": "tỉnh",
+    "phoneCode": "237"
+  },
+  {
+    "id": "0b317bda-883c-49ba-886b-b90700c2ef93",
+    "name": "Tỉnh Nghệ An",
+    "code": "40",
+    "codeName": "tinh_nghe_an",
+    "divisionType": "tỉnh",
+    "phoneCode": "238"
+  },
+  {
+    "id": "6e084ae7-06b9-4a75-a334-a608dc0f49bb",
+    "name": "Tỉnh Hà Tĩnh",
+    "code": "42",
+    "codeName": "tinh_ha_tinh",
+    "divisionType": "tỉnh",
+    "phoneCode": "239"
+  },
+  {
+    "id": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf",
+    "name": "Tỉnh Quảng Bình",
+    "code": "44",
+    "codeName": "tinh_quang_binh",
+    "divisionType": "tỉnh",
+    "phoneCode": "232"
+  },
+  {
+    "id": "7641eef8-ff7e-4aa2-9493-442da5a5065d",
+    "name": "Tỉnh Quảng Trị",
+    "code": "45",
+    "codeName": "tinh_quang_tri",
+    "divisionType": "tỉnh",
+    "phoneCode": "233"
+  },
+  {
+    "id": "0ec00324-9726-4750-a584-03403055f338",
+    "name": "Thành phố Huế",
+    "code": "46",
+    "codeName": "thanh_pho_hue",
+    "divisionType": "tỉnh",
+    "phoneCode": "234"
+  },
+  {
+    "id": "1a10848a-81fb-4672-9120-0667abe36b0c",
+    "name": "Thành phố Đà Nẵng",
+    "code": "48",
+    "codeName": "thanh_pho_da_nang",
+    "divisionType": "tỉnh",
+    "phoneCode": "236"
+  },
+  {
+    "id": "d5296228-fb69-4cae-826e-70ddadebcc16",
+    "name": "Tỉnh Quảng Nam",
+    "code": "49",
+    "codeName": "tinh_quang_nam",
+    "divisionType": "tỉnh",
+    "phoneCode": "235"
+  },
+  {
+    "id": "678ac49c-9805-49c8-957c-5cb7b6388d49",
+    "name": "Tỉnh Quảng Ngãi",
+    "code": "51",
+    "codeName": "tinh_quang_ngai",
+    "divisionType": "tỉnh",
+    "phoneCode": "255"
+  },
+  {
+    "id": "0d011a70-53ed-458c-a86d-0637d83edf06",
+    "name": "Tỉnh Bình Định",
+    "code": "52",
+    "codeName": "tinh_binh_dinh",
+    "divisionType": "tỉnh",
+    "phoneCode": "256"
+  },
+  {
+    "id": "adea972f-f77f-4564-b148-f3e2b1877e65",
+    "name": "Tỉnh Phú Yên",
+    "code": "54",
+    "codeName": "tinh_phu_yen",
+    "divisionType": "tỉnh",
+    "phoneCode": "257"
+  },
+  {
+    "id": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330",
+    "name": "Tỉnh Khánh Hòa",
+    "code": "56",
+    "codeName": "tinh_khanh_hoa",
+    "divisionType": "tỉnh",
+    "phoneCode": "258"
+  },
+  {
+    "id": "2445f02d-7c6a-4666-becf-c98de4ebc575",
+    "name": "Tỉnh Ninh Thuận",
+    "code": "58",
+    "codeName": "tinh_ninh_thuan",
+    "divisionType": "tỉnh",
+    "phoneCode": "259"
+  },
+  {
+    "id": "fe21957b-9510-4d63-92d5-0258c60f0f24",
+    "name": "Tỉnh Bình Thuận",
+    "code": "60",
+    "codeName": "tinh_binh_thuan",
+    "divisionType": "tỉnh",
+    "phoneCode": "252"
+  },
+  {
+    "id": "e3379eb7-b548-4331-9e50-bc602f3e927d",
+    "name": "Tỉnh Kon Tum",
+    "code": "62",
+    "codeName": "tinh_kon_tum",
+    "divisionType": "tỉnh",
+    "phoneCode": "260"
+  },
+  {
+    "id": "eb27f2d9-2566-4383-bd69-3b2504e2f227",
+    "name": "Tỉnh Gia Lai",
+    "code": "64",
+    "codeName": "tinh_gia_lai",
+    "divisionType": "tỉnh",
+    "phoneCode": "269"
+  },
+  {
+    "id": "eb35e281-cbcd-4ac4-8cef-c22e1682816b",
+    "name": "Tỉnh Đắk Lắk",
+    "code": "66",
+    "codeName": "tinh_dak_lak",
+    "divisionType": "tỉnh",
+    "phoneCode": "262"
+  },
+  {
+    "id": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d",
+    "name": "Tỉnh Đắk Nông",
+    "code": "67",
+    "codeName": "tinh_dak_nong",
+    "divisionType": "tỉnh",
+    "phoneCode": "261"
+  },
+  {
+    "id": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4",
+    "name": "Tỉnh Lâm Đồng",
+    "code": "68",
+    "codeName": "tinh_lam_dong",
+    "divisionType": "tỉnh",
+    "phoneCode": "263"
+  },
+  {
+    "id": "6fae1648-66dc-4091-9042-b143f00d8895",
+    "name": "Tỉnh Bình Phước",
+    "code": "70",
+    "codeName": "tinh_binh_phuoc",
+    "divisionType": "tỉnh",
+    "phoneCode": "271"
+  },
+  {
+    "id": "f991dd1e-7aa2-4a17-bd22-b65b43683251",
+    "name": "Tỉnh Tây Ninh",
+    "code": "72",
+    "codeName": "tinh_tay_ninh",
+    "divisionType": "tỉnh",
+    "phoneCode": "276"
+  },
+  {
+    "id": "a9d0f649-e52a-4861-9a38-e838aadd68ac",
+    "name": "Tỉnh Bình Dương",
+    "code": "74",
+    "codeName": "tinh_binh_duong",
+    "divisionType": "tỉnh",
+    "phoneCode": "274"
+  },
+  {
+    "id": "17e1ab39-4407-4339-a348-a493b1f9c595",
+    "name": "Tỉnh Đồng Nai",
+    "code": "75",
+    "codeName": "tinh_dong_nai",
+    "divisionType": "tỉnh",
+    "phoneCode": "251"
+  },
+  {
+    "id": "c41f14cd-e949-4e78-8fa7-b34a42429a08",
+    "name": "Tỉnh Bà Rịa - Vũng Tàu",
+    "code": "77",
+    "codeName": "tinh_ba_ria_vung_tau",
+    "divisionType": "tỉnh",
+    "phoneCode": "254"
+  },
+  {
+    "id": "e80cd008-8875-47e4-b263-47dc289d1af4",
+    "name": "Thành phố Hồ Chí Minh",
+    "code": "79",
+    "codeName": "thanh_pho_ho_chi_minh",
+    "divisionType": "tỉnh",
+    "phoneCode": "28"
+  },
+  {
+    "id": "c148376d-2abd-40b7-a511-aaa02e3569bd",
+    "name": "Tỉnh Long An",
+    "code": "80",
+    "codeName": "tinh_long_an",
+    "divisionType": "tỉnh",
+    "phoneCode": "272"
+  },
+  {
+    "id": "1d13f93f-130a-4259-bb92-a6e1cbdc5963",
+    "name": "Tỉnh Tiền Giang",
+    "code": "82",
+    "codeName": "tinh_tien_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "273"
+  },
+  {
+    "id": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae",
+    "name": "Tỉnh Bến Tre",
+    "code": "83",
+    "codeName": "tinh_ben_tre",
+    "divisionType": "tỉnh",
+    "phoneCode": "275"
+  },
+  {
+    "id": "f5fdde3b-f289-42d5-a1cf-ffe806d62986",
+    "name": "Tỉnh Trà Vinh",
+    "code": "84",
+    "codeName": "tinh_tra_vinh",
+    "divisionType": "tỉnh",
+    "phoneCode": "294"
+  },
+  {
+    "id": "73c03e0d-8720-4d11-9239-42b84378b177",
+    "name": "Tỉnh Vĩnh Long",
+    "code": "86",
+    "codeName": "tinh_vinh_long",
+    "divisionType": "tỉnh",
+    "phoneCode": "270"
+  },
+  {
+    "id": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d",
+    "name": "Tỉnh Đồng Tháp",
+    "code": "87",
+    "codeName": "tinh_dong_thap",
+    "divisionType": "tỉnh",
+    "phoneCode": "277"
+  },
+  {
+    "id": "9b2b8636-814f-44df-b586-7008dd55f33b",
+    "name": "Tỉnh An Giang",
+    "code": "89",
+    "codeName": "tinh_an_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "296"
+  },
+  {
+    "id": "af5a448c-6fd6-4817-b20d-9677bedf5bdf",
+    "name": "Tỉnh Kiên Giang",
+    "code": "91",
+    "codeName": "tinh_kien_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "297"
+  },
+  {
+    "id": "e941517f-814c-4a18-9a8a-b3399a5ae75a",
+    "name": "Thành phố Cần Thơ",
+    "code": "92",
+    "codeName": "thanh_pho_can_tho",
+    "divisionType": "tỉnh",
+    "phoneCode": "292"
+  },
+  {
+    "id": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51",
+    "name": "Tỉnh Hậu Giang",
+    "code": "93",
+    "codeName": "tinh_hau_giang",
+    "divisionType": "tỉnh",
+    "phoneCode": "293"
+  },
+  {
+    "id": "e7e17950-2121-4c0e-83ec-8562828db805",
+    "name": "Tỉnh Sóc Trăng",
+    "code": "94",
+    "codeName": "tinh_soc_trang",
+    "divisionType": "tỉnh",
+    "phoneCode": "299"
+  },
+  {
+    "id": "f27b73b4-241b-4bbc-b775-290184dc1d1d",
+    "name": "Tỉnh Bạc Liêu",
+    "code": "95",
+    "codeName": "tinh_bac_lieu",
+    "divisionType": "tỉnh",
+    "phoneCode": "291"
+  },
+  {
+    "id": "8b799621-1bfd-4b3a-a098-dfe23d0c7162",
+    "name": "Tỉnh Cà Mau",
+    "code": "96",
+    "codeName": "tinh_ca_mau",
+    "divisionType": "tỉnh",
+    "phoneCode": "290"
+  }
+]

@@ -1,0 +1,6266 @@
+[
+  {
+    "id": "01ea807c-c488-4767-a6ca-63816ce7d5ca",
+    "name": "Quận Ba Đình",
+    "code": "1",
+    "codeName": "quan_ba_dinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "2ce09a96-a7f1-41d1-ad44-dea403e01067",
+    "name": "Quận Hoàn Kiếm",
+    "code": "2",
+    "codeName": "quan_hoan_kiem",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "7616dcb3-2f80-41c1-aedc-346da5c25659",
+    "name": "Quận Tây Hồ",
+    "code": "3",
+    "codeName": "quan_tay_ho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "d190c65b-046d-4b74-8d85-fc042aaf3e18",
+    "name": "Quận Long Biên",
+    "code": "4",
+    "codeName": "quan_long_bien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "d96b8674-a9af-4e04-98a1-e5edb95f0a20",
+    "name": "Quận Cầu Giấy",
+    "code": "5",
+    "codeName": "quan_cau_giay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "b7fd225f-7714-4318-979b-062910163b9f",
+    "name": "Quận Đống Đa",
+    "code": "6",
+    "codeName": "quan_dong_da",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "147e6394-bac1-494c-b0d3-6a148e1d6563",
+    "name": "Quận Hai Bà Trưng",
+    "code": "7",
+    "codeName": "quan_hai_ba_trung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "7a86374b-289e-4838-8610-087bd393e0ed",
+    "name": "Quận Hoàng Mai",
+    "code": "8",
+    "codeName": "quan_hoang_mai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "65ec4631-1c17-4615-b380-c027107e75c2",
+    "name": "Quận Thanh Xuân",
+    "code": "9",
+    "codeName": "quan_thanh_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "0c27f365-490c-4a39-afcf-ded0c80d747e",
+    "name": "Huyện Sóc Sơn",
+    "code": "16",
+    "codeName": "huyen_soc_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "9bba7446-2c1d-46c4-b59b-cccc422d81be",
+    "name": "Huyện Đông Anh",
+    "code": "17",
+    "codeName": "huyen_dong_anh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "b1b63351-8b06-43b5-9f9b-67bd34f95b46",
+    "name": "Huyện Gia Lâm",
+    "code": "18",
+    "codeName": "huyen_gia_lam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "7f983623-112f-4de2-8ffe-c39a940e807f",
+    "name": "Quận Nam Từ Liêm",
+    "code": "19",
+    "codeName": "quan_nam_tu_liem",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "cc205066-68d2-448e-82e3-f99ce4aceba2",
+    "name": "Huyện Thanh Trì",
+    "code": "20",
+    "codeName": "huyen_thanh_tri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "d39a8cdf-150b-4e76-ac19-236d2e88009c",
+    "name": "Quận Bắc Từ Liêm",
+    "code": "21",
+    "codeName": "quan_bac_tu_liem",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "d30296c0-36e0-4c57-ad27-815a3d57dcbc",
+    "name": "Huyện Mê Linh",
+    "code": "250",
+    "codeName": "huyen_me_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "f6266b29-e7a4-4522-ab4b-74372b44cc63",
+    "name": "Quận Hà Đông",
+    "code": "268",
+    "codeName": "quan_ha_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "a803d4f1-4bcf-4a07-8122-ed80d4847017",
+    "name": "Thị xã Sơn Tây",
+    "code": "269",
+    "codeName": "thi_xa_son_tay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "cb49225c-a23f-4e57-bdc3-14aca909f011",
+    "name": "Huyện Ba Vì",
+    "code": "271",
+    "codeName": "huyen_ba_vi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "f9766661-0f7d-4874-a35d-7180fa92ac22",
+    "name": "Huyện Phúc Thọ",
+    "code": "272",
+    "codeName": "huyen_phuc_tho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "88061ada-9d54-4d75-add7-62b5818fd1ca",
+    "name": "Huyện Đan Phượng",
+    "code": "273",
+    "codeName": "huyen_dan_phuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "5cae9699-3833-4897-82d5-0bc0073730b9",
+    "name": "Huyện Hoài Đức",
+    "code": "274",
+    "codeName": "huyen_hoai_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "66a3b984-9446-4fd5-b47a-c55b5e2a8bea",
+    "name": "Huyện Quốc Oai",
+    "code": "275",
+    "codeName": "huyen_quoc_oai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "dd6b13ed-cf67-4873-97c5-c58082bacb26",
+    "name": "Huyện Thạch Thất",
+    "code": "276",
+    "codeName": "huyen_thach_that",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "820b8340-7b1c-4043-9641-79091038fa4a",
+    "name": "Huyện Chương Mỹ",
+    "code": "277",
+    "codeName": "huyen_chuong_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "bac2ce87-a53e-42a8-8adf-1922086bb505",
+    "name": "Huyện Thanh Oai",
+    "code": "278",
+    "codeName": "huyen_thanh_oai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "101209d7-b27a-436b-98de-70e6c3db5ab7",
+    "name": "Huyện Thường Tín",
+    "code": "279",
+    "codeName": "huyen_thuong_tin",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "bf7dc1f7-605d-4b32-97e6-dfb55ffd2acf",
+    "name": "Huyện Phú Xuyên",
+    "code": "280",
+    "codeName": "huyen_phu_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "03379123-5ce0-4853-b47b-f91b7d0e8992",
+    "name": "Huyện Ứng Hòa",
+    "code": "281",
+    "codeName": "huyen_ung_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "4b4dbd3f-0de7-4570-a41a-7374ba7d93a2",
+    "name": "Huyện Mỹ Đức",
+    "code": "282",
+    "codeName": "huyen_my_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0f8433a9-b717-4ec5-affa-63e2c600d70e"
+  },
+  {
+    "id": "9d432fed-2d3a-4a36-ab22-9322c80eb9a3",
+    "name": "Thành phố Hà Giang",
+    "code": "24",
+    "codeName": "thanh_pho_ha_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "4eb637e8-40e1-42a0-afdf-23d62056a39c",
+    "name": "Huyện Đồng Văn",
+    "code": "26",
+    "codeName": "huyen_dong_van",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "e4d48c95-2576-4c9e-8ab9-23a8d4330ee3",
+    "name": "Huyện Mèo Vạc",
+    "code": "27",
+    "codeName": "huyen_meo_vac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "d7b889f8-717e-47ad-816d-dfad68b38b8a",
+    "name": "Huyện Yên Minh",
+    "code": "28",
+    "codeName": "huyen_yen_minh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "93de4a6c-3d8f-4718-9571-ee938ecc0152",
+    "name": "Huyện Quản Bạ",
+    "code": "29",
+    "codeName": "huyen_quan_ba",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "d254c03f-0e0b-4356-a562-24a6fd950dae",
+    "name": "Huyện Vị Xuyên",
+    "code": "30",
+    "codeName": "huyen_vi_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "0dfe341c-fb63-4ce7-9aaa-6922b3a5ce41",
+    "name": "Huyện Bắc Mê",
+    "code": "31",
+    "codeName": "huyen_bac_me",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "7502fe19-0366-453c-8dbd-ef63568a312b",
+    "name": "Huyện Hoàng Su Phì",
+    "code": "32",
+    "codeName": "huyen_hoang_su_phi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "8c0142b3-6af7-48c0-aebb-779c8e9aa1b0",
+    "name": "Huyện Xín Mần",
+    "code": "33",
+    "codeName": "huyen_xin_man",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "f6de7357-8357-45af-a9b1-31bdcdda374d",
+    "name": "Huyện Bắc Quang",
+    "code": "34",
+    "codeName": "huyen_bac_quang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "60182ecd-20f6-49f9-bbb0-81f6f8935337",
+    "name": "Huyện Quang Bình",
+    "code": "35",
+    "codeName": "huyen_quang_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "38dd3b1a-8f46-4cfd-8b73-a12238a83acb"
+  },
+  {
+    "id": "fc167f98-b54a-41ed-8799-8f51aaf5d11e",
+    "name": "Thành phố Cao Bằng",
+    "code": "40",
+    "codeName": "thanh_pho_cao_bang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "4d4865ec-aeb9-4840-ac41-131ad60c7dd0",
+    "name": "Huyện Bảo Lâm",
+    "code": "42",
+    "codeName": "huyen_bao_lam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "985b7179-8be6-44f3-afd8-df52ed27ed04",
+    "name": "Huyện Bảo Lạc",
+    "code": "43",
+    "codeName": "huyen_bao_lac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "3b08e108-53fe-44cf-8f9e-db1d10e8fdc6",
+    "name": "Huyện Hà Quảng",
+    "code": "45",
+    "codeName": "huyen_ha_quang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "93439785-7605-41b6-92f6-1748dd42c120",
+    "name": "Huyện Trùng Khánh",
+    "code": "47",
+    "codeName": "huyen_trung_khanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "6501e237-4d99-4f9d-9c89-e37913d4b092",
+    "name": "Huyện Hạ Lang",
+    "code": "48",
+    "codeName": "huyen_ha_lang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "7f39aaa8-e7fe-4b76-ae50-59fcae312481",
+    "name": "Huyện Quảng Hòa",
+    "code": "49",
+    "codeName": "huyen_quang_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "d2c3721f-f20d-4f89-926a-8b58885c9bd7",
+    "name": "Huyện Hoà An",
+    "code": "51",
+    "codeName": "huyen_hoa_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "de518841-00cf-41e8-8ec5-2bcbdf84fb12",
+    "name": "Huyện Nguyên Bình",
+    "code": "52",
+    "codeName": "huyen_nguyen_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "cf9e54e7-3d4c-4681-ba20-b8bf228e5d0f",
+    "name": "Huyện Thạch An",
+    "code": "53",
+    "codeName": "huyen_thach_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "ea4fc802-cc74-4aee-ad45-925521dbcdf1"
+  },
+  {
+    "id": "422297c6-9272-4bbc-9064-d1f63552f3d2",
+    "name": "Thành Phố Bắc Kạn",
+    "code": "58",
+    "codeName": "thanh_pho_bac_kan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "fc14d463-b123-49ef-925f-13c253ebec5a",
+    "name": "Huyện Pác Nặm",
+    "code": "60",
+    "codeName": "huyen_pac_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "d0d688fa-13de-4685-9ee8-796619b48427",
+    "name": "Huyện Ba Bể",
+    "code": "61",
+    "codeName": "huyen_ba_be",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "99a2775d-5e16-479f-b768-4f929468c9b7",
+    "name": "Huyện Ngân Sơn",
+    "code": "62",
+    "codeName": "huyen_ngan_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "f04d7767-5400-45ee-b924-5b17a0023ed7",
+    "name": "Huyện Bạch Thông",
+    "code": "63",
+    "codeName": "huyen_bach_thong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "298d1243-564e-4673-8f50-7be2f11ac8e5",
+    "name": "Huyện Chợ Đồn",
+    "code": "64",
+    "codeName": "huyen_cho_don",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "3502673d-13d9-4b87-931a-26ce7dcb38cd",
+    "name": "Huyện Chợ Mới",
+    "code": "65",
+    "codeName": "huyen_cho_moi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "1c5ca203-66da-4f27-9320-2746abab2118",
+    "name": "Huyện Na Rì",
+    "code": "66",
+    "codeName": "huyen_na_ri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "742ccbf4-5b71-4c4e-968c-32bc6758127d"
+  },
+  {
+    "id": "1017cc49-90ae-42e5-9bd4-0f1ad2b7d690",
+    "name": "Thành phố Tuyên Quang",
+    "code": "70",
+    "codeName": "thanh_pho_tuyen_quang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "690506cf-ef8e-421b-b2a8-41b55fae6ced",
+    "name": "Huyện Lâm Bình",
+    "code": "71",
+    "codeName": "huyen_lam_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "843ef235-6bb6-457d-852d-c12699690098",
+    "name": "Huyện Na Hang",
+    "code": "72",
+    "codeName": "huyen_na_hang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "9473ae0a-07e9-4e12-b903-de8498020119",
+    "name": "Huyện Chiêm Hóa",
+    "code": "73",
+    "codeName": "huyen_chiem_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "5767c4b5-baca-4cea-b45d-140ab700e278",
+    "name": "Huyện Hàm Yên",
+    "code": "74",
+    "codeName": "huyen_ham_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "de71e733-c9d0-448a-96b7-61f0cdbcd21b",
+    "name": "Huyện Yên Sơn",
+    "code": "75",
+    "codeName": "huyen_yen_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "cbeb3791-5b27-4050-b984-0721a29ab9bd",
+    "name": "Huyện Sơn Dương",
+    "code": "76",
+    "codeName": "huyen_son_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a8681682-b902-49cc-9b65-f67c1462218a"
+  },
+  {
+    "id": "2459d717-264c-4929-9ebb-6681478430d9",
+    "name": "Thành phố Lào Cai",
+    "code": "80",
+    "codeName": "thanh_pho_lao_cai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "3d27407f-1067-4bed-8095-f2933e09522b",
+    "name": "Huyện Bát Xát",
+    "code": "82",
+    "codeName": "huyen_bat_xat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "1f30317c-08fb-4713-8551-d327e33d0655",
+    "name": "Huyện Mường Khương",
+    "code": "83",
+    "codeName": "huyen_muong_khuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "68d63cb2-90ae-4a62-a43a-3f2d4370f935",
+    "name": "Huyện Si Ma Cai",
+    "code": "84",
+    "codeName": "huyen_si_ma_cai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "8a4fc1ce-1756-4bab-8f57-3c0c2f9589b8",
+    "name": "Huyện Bắc Hà",
+    "code": "85",
+    "codeName": "huyen_bac_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "72b6d768-082b-4b5c-ae8d-2d91d1c0d75c",
+    "name": "Huyện Bảo Thắng",
+    "code": "86",
+    "codeName": "huyen_bao_thang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "09372751-d858-4d17-86e9-fe7838bb7f3e",
+    "name": "Huyện Bảo Yên",
+    "code": "87",
+    "codeName": "huyen_bao_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "2b828db6-8d88-44c8-9afb-fe069b947d10",
+    "name": "Thị xã Sa Pa",
+    "code": "88",
+    "codeName": "thi_xa_sa_pa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "aa1b25be-1653-4fa4-a5d2-b705a535639d",
+    "name": "Huyện Văn Bàn",
+    "code": "89",
+    "codeName": "huyen_van_ban",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "b8eb86f7-df23-453a-9d7f-6b3281ed2969"
+  },
+  {
+    "id": "5cc27bd3-2d7d-4396-a78e-4be3d16e1198",
+    "name": "Thành phố Điện Biên Phủ",
+    "code": "94",
+    "codeName": "thanh_pho_dien_bien_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "7be7d8e9-af87-4bff-9502-1d643c1f8c36",
+    "name": "Thị xã Mường Lay",
+    "code": "95",
+    "codeName": "thi_xa_muong_lay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "6cdf180d-e568-448d-9f42-bdb2f47a40d0",
+    "name": "Huyện Mường Nhé",
+    "code": "96",
+    "codeName": "huyen_muong_nhe",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "e93cc9a5-ad5f-4633-a4ab-efa047aa1a37",
+    "name": "Huyện Mường Chà",
+    "code": "97",
+    "codeName": "huyen_muong_cha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "dc386198-80fb-4b1a-977d-b5cd541a8c6e",
+    "name": "Huyện Tủa Chùa",
+    "code": "98",
+    "codeName": "huyen_tua_chua",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "0f8110b1-914f-43e2-a3d6-adabec7313cf",
+    "name": "Huyện Tuần Giáo",
+    "code": "99",
+    "codeName": "huyen_tuan_giao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "0ca3baaa-d12a-4334-b805-d1dc2b10a7c2",
+    "name": "Huyện Điện Biên",
+    "code": "100",
+    "codeName": "huyen_dien_bien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "9637de0d-7bb2-4563-979c-a700ee63ddca",
+    "name": "Huyện Điện Biên Đông",
+    "code": "101",
+    "codeName": "huyen_dien_bien_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "24ad07b4-9039-465c-832f-10aea5808ae5",
+    "name": "Huyện Mường Ảng",
+    "code": "102",
+    "codeName": "huyen_muong_ang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "8800364b-cdc1-4efd-b44a-43766cd9c7d0",
+    "name": "Huyện Nậm Pồ",
+    "code": "103",
+    "codeName": "huyen_nam_po",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e1051ee7-124a-40ba-8a7f-53866ecdc6d6"
+  },
+  {
+    "id": "e919d67f-7c37-4e88-8e60-b37adb03511c",
+    "name": "Thành phố Lai Châu",
+    "code": "105",
+    "codeName": "thanh_pho_lai_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "18f5f798-d438-4dda-a65c-eb62d8b4cf93",
+    "name": "Huyện Tam Đường",
+    "code": "106",
+    "codeName": "huyen_tam_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "a90f98a8-c966-41d0-abdd-0fd184dd1645",
+    "name": "Huyện Mường Tè",
+    "code": "107",
+    "codeName": "huyen_muong_te",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "3f1062ed-5530-4dd5-9aad-b48aaac3630d",
+    "name": "Huyện Sìn Hồ",
+    "code": "108",
+    "codeName": "huyen_sin_ho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "512a916d-27c6-4b27-8389-0387fd06473d",
+    "name": "Huyện Phong Thổ",
+    "code": "109",
+    "codeName": "huyen_phong_tho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "f0a4deb0-6590-4db8-ae26-bbbab1aaa23a",
+    "name": "Huyện Than Uyên",
+    "code": "110",
+    "codeName": "huyen_than_uyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "a35c9e61-2b6d-48df-ae71-a1c4467eb8d2",
+    "name": "Huyện Tân Uyên",
+    "code": "111",
+    "codeName": "huyen_tan_uyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "11b5f010-e982-4a64-bc51-1da897e76543",
+    "name": "Huyện Nậm Nhùn",
+    "code": "112",
+    "codeName": "huyen_nam_nhun",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f10187ab-7211-414a-bfa1-6917f8b5c7a5"
+  },
+  {
+    "id": "715010db-1fa2-4042-94d9-cd13319bf6cf",
+    "name": "Thành phố Sơn La",
+    "code": "116",
+    "codeName": "thanh_pho_son_la",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "efba6517-53a6-4169-99eb-4328ff99e5dc",
+    "name": "Huyện Quỳnh Nhai",
+    "code": "118",
+    "codeName": "huyen_quynh_nhai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "faf91ad5-9250-414e-9417-b216ccf8fbf9",
+    "name": "Huyện Thuận Châu",
+    "code": "119",
+    "codeName": "huyen_thuan_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "146ff9eb-ac9f-4864-b38a-ead6859d25d5",
+    "name": "Huyện Mường La",
+    "code": "120",
+    "codeName": "huyen_muong_la",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "528c723f-b2a0-4471-b17a-b122b6351209",
+    "name": "Huyện Bắc Yên",
+    "code": "121",
+    "codeName": "huyen_bac_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "465101d3-72e2-4552-9420-8072c8d84216",
+    "name": "Huyện Phù Yên",
+    "code": "122",
+    "codeName": "huyen_phu_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "39d97d1b-07f1-4a94-8fa7-60d1a0d2518f",
+    "name": "Huyện Mộc Châu",
+    "code": "123",
+    "codeName": "huyen_moc_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "66c55ba7-5580-494b-8ebc-1698d02097c0",
+    "name": "Huyện Yên Châu",
+    "code": "124",
+    "codeName": "huyen_yen_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "590480f6-54b0-4bd1-84c6-404e61ca5f80",
+    "name": "Huyện Mai Sơn",
+    "code": "125",
+    "codeName": "huyen_mai_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "402b7271-877d-4102-9b64-08f8e4e30400",
+    "name": "Huyện Sông Mã",
+    "code": "126",
+    "codeName": "huyen_song_ma",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "06a118db-34c5-4f50-87c4-d0c2180c2f87",
+    "name": "Huyện Sốp Cộp",
+    "code": "127",
+    "codeName": "huyen_sop_cop",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "00a4ce0a-8862-4a71-96fc-9f28edc2c329",
+    "name": "Huyện Vân Hồ",
+    "code": "128",
+    "codeName": "huyen_van_ho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "019563d8-9ca6-4925-84a7-9c368d920e47"
+  },
+  {
+    "id": "0224af1b-765d-48f1-ab51-71e2c114f04e",
+    "name": "Thành phố Yên Bái",
+    "code": "132",
+    "codeName": "thanh_pho_yen_bai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "aba25122-9f86-43c9-87d3-3696aca1c0e3",
+    "name": "Thị xã Nghĩa Lộ",
+    "code": "133",
+    "codeName": "thi_xa_nghia_lo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "289746b3-ff84-4052-a054-a04ff6f8c687",
+    "name": "Huyện Lục Yên",
+    "code": "135",
+    "codeName": "huyen_luc_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "788a46ba-3e3f-4b87-8a3d-227e65e48abf",
+    "name": "Huyện Văn Yên",
+    "code": "136",
+    "codeName": "huyen_van_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "6d81ef92-ede7-4e92-ab99-444feee7ee9d",
+    "name": "Huyện Mù Căng Chải",
+    "code": "137",
+    "codeName": "huyen_mu_cang_chai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "4e81c83c-bdc1-47d3-8a06-d4031b034778",
+    "name": "Huyện Trấn Yên",
+    "code": "138",
+    "codeName": "huyen_tran_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "4b9b2011-56f5-416e-9174-5dbde97ca677",
+    "name": "Huyện Trạm Tấu",
+    "code": "139",
+    "codeName": "huyen_tram_tau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "fe1eb434-88d1-49cb-8ecb-edfcd37765fc",
+    "name": "Huyện Văn Chấn",
+    "code": "140",
+    "codeName": "huyen_van_chan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "5ee1c53e-0799-4491-9256-d91a8f5aa1d7",
+    "name": "Huyện Yên Bình",
+    "code": "141",
+    "codeName": "huyen_yen_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "88cfba1b-1704-4118-8593-74610535c848"
+  },
+  {
+    "id": "f8a991b3-2068-48a3-9924-1ecf1de8d81b",
+    "name": "Thành phố Hòa Bình",
+    "code": "148",
+    "codeName": "thanh_pho_hoa_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "ff94297d-1ee1-403b-b4e8-47093ed5f0f3",
+    "name": "Huyện Đà Bắc",
+    "code": "150",
+    "codeName": "huyen_da_bac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "009a78c5-c7ad-4715-9032-984c5fa0dc69",
+    "name": "Huyện Lương Sơn",
+    "code": "152",
+    "codeName": "huyen_luong_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "a7ff8e70-700f-4648-93d6-0a6884cbc40d",
+    "name": "Huyện Kim Bôi",
+    "code": "153",
+    "codeName": "huyen_kim_boi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "0df4502a-1aa3-47e0-8a46-e9e0f2d387a8",
+    "name": "Huyện Cao Phong",
+    "code": "154",
+    "codeName": "huyen_cao_phong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "e6169c28-bff4-4b5e-9581-ec1ed28de09d",
+    "name": "Huyện Tân Lạc",
+    "code": "155",
+    "codeName": "huyen_tan_lac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "f04138ce-7416-4b07-99fc-8c6ca2453bb5",
+    "name": "Huyện Mai Châu",
+    "code": "156",
+    "codeName": "huyen_mai_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "97d0f7cc-55a9-4265-ba88-9c4da4242fd2",
+    "name": "Huyện Lạc Sơn",
+    "code": "157",
+    "codeName": "huyen_lac_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "9d0dd5f7-6ed1-40ba-a273-447e749a6d71",
+    "name": "Huyện Yên Thủy",
+    "code": "158",
+    "codeName": "huyen_yen_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "cefc2978-10db-4d1a-b05a-b9812eabb12e",
+    "name": "Huyện Lạc Thủy",
+    "code": "159",
+    "codeName": "huyen_lac_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5349e880-9901-40a9-b8d8-c9a053273f1b"
+  },
+  {
+    "id": "5fd7fe8a-13a9-4bd4-a029-1270cde4a3ad",
+    "name": "Thành phố Thái Nguyên",
+    "code": "164",
+    "codeName": "thanh_pho_thai_nguyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "553113fa-420e-4cf7-b8e5-3e89c5ac2e60",
+    "name": "Thành phố Sông Công",
+    "code": "165",
+    "codeName": "thanh_pho_song_cong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "6e01047f-9962-4368-bf05-d7224c96610e",
+    "name": "Huyện Định Hóa",
+    "code": "167",
+    "codeName": "huyen_dinh_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "d660fee8-b423-44a6-81e2-72d05b0b8c4f",
+    "name": "Huyện Phú Lương",
+    "code": "168",
+    "codeName": "huyen_phu_luong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "f0144f5a-1d79-42af-bb03-923c8cb3043a",
+    "name": "Huyện Đồng Hỷ",
+    "code": "169",
+    "codeName": "huyen_dong_hy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "5ad78280-dd62-40a7-b59e-29c9c7ecbc55",
+    "name": "Huyện Võ Nhai",
+    "code": "170",
+    "codeName": "huyen_vo_nhai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "92b3ef6a-5153-4041-980a-84dba639b55a",
+    "name": "Huyện Đại Từ",
+    "code": "171",
+    "codeName": "huyen_dai_tu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "c42e04fb-7d21-4e15-ac7f-3703537c7668",
+    "name": "Thành phố Phổ Yên",
+    "code": "172",
+    "codeName": "thanh_pho_pho_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "d9bd9d39-c017-4da5-b7fb-7f296c58bbbf",
+    "name": "Huyện Phú Bình",
+    "code": "173",
+    "codeName": "huyen_phu_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "071c23fe-5652-4d6b-bee2-092f120d6937"
+  },
+  {
+    "id": "12bb54f4-8c0b-4964-a3b0-6d5dc40946c8",
+    "name": "Thành phố Lạng Sơn",
+    "code": "178",
+    "codeName": "thanh_pho_lang_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "18fa6dc4-c5eb-4e94-ae84-18ac2b609ad6",
+    "name": "Huyện Tràng Định",
+    "code": "180",
+    "codeName": "huyen_trang_dinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "b95efc82-a16c-41f4-afb2-96ce61c792a8",
+    "name": "Huyện Bình Gia",
+    "code": "181",
+    "codeName": "huyen_binh_gia",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "0548ff22-1952-41ac-adfb-6f25b7e45efb",
+    "name": "Huyện Văn Lãng",
+    "code": "182",
+    "codeName": "huyen_van_lang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "1aa23792-9c66-470a-a4c9-4517b4e540bf",
+    "name": "Huyện Cao Lộc",
+    "code": "183",
+    "codeName": "huyen_cao_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "9ee66a0c-0c9e-45a2-a640-e9859f462db4",
+    "name": "Huyện Văn Quan",
+    "code": "184",
+    "codeName": "huyen_van_quan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "fa46f5bf-5078-46b0-9d7a-9b7346dac72c",
+    "name": "Huyện Bắc Sơn",
+    "code": "185",
+    "codeName": "huyen_bac_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "c6473d5a-07c5-498d-9e34-a983792ca2da",
+    "name": "Huyện Hữu Lũng",
+    "code": "186",
+    "codeName": "huyen_huu_lung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "541b3803-67b0-4f34-a568-69ccb22e5bbb",
+    "name": "Huyện Chi Lăng",
+    "code": "187",
+    "codeName": "huyen_chi_lang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "656f0e3f-ac32-4b58-83e8-1608e02363ce",
+    "name": "Huyện Lộc Bình",
+    "code": "188",
+    "codeName": "huyen_loc_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "c89b0cdd-9452-4ad6-8fee-4fa7987c897a",
+    "name": "Huyện Đình Lập",
+    "code": "189",
+    "codeName": "huyen_dinh_lap",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f7721efb-b934-4a4c-bb5f-eecd7f86d68f"
+  },
+  {
+    "id": "a1a12fcb-400e-4f20-9e75-3e7afddeb87b",
+    "name": "Thành phố Hạ Long",
+    "code": "193",
+    "codeName": "thanh_pho_ha_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "9dc3133d-3889-41bc-abc0-ff198bb5d70a",
+    "name": "Thành phố Móng Cái",
+    "code": "194",
+    "codeName": "thanh_pho_mong_cai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "0d2e2ea5-8e9f-4242-82fb-557ef9fab172",
+    "name": "Thành phố Cẩm Phả",
+    "code": "195",
+    "codeName": "thanh_pho_cam_pha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "acf9f6a1-91f6-4462-a2c4-625bb2ff083c",
+    "name": "Thành phố Uông Bí",
+    "code": "196",
+    "codeName": "thanh_pho_uong_bi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "a9630a64-9a44-4779-8d93-6c85831cde17",
+    "name": "Huyện Bình Liêu",
+    "code": "198",
+    "codeName": "huyen_binh_lieu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "05f30f10-0cd3-4c58-b63c-3460d1538d62",
+    "name": "Huyện Tiên Yên",
+    "code": "199",
+    "codeName": "huyen_tien_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "22b74b4b-6554-488d-be71-d09550b28424",
+    "name": "Huyện Đầm Hà",
+    "code": "200",
+    "codeName": "huyen_dam_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "fff2dfb3-4556-441b-9497-219307b095db",
+    "name": "Huyện Hải Hà",
+    "code": "201",
+    "codeName": "huyen_hai_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "4da8691d-f640-4004-8618-8f0775ba9dca",
+    "name": "Huyện Ba Chẽ",
+    "code": "202",
+    "codeName": "huyen_ba_che",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "20328e00-d767-455d-ba8a-06728bafe2c0",
+    "name": "Huyện Vân Đồn",
+    "code": "203",
+    "codeName": "huyen_van_don",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "459a9ea1-ecc4-4fc5-9149-6e283afe301e",
+    "name": "Thành phố Đông Triều",
+    "code": "205",
+    "codeName": "thanh_pho_dong_trieu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "f15b745a-138e-42ec-ae20-21059a9b9713",
+    "name": "Thị xã Quảng Yên",
+    "code": "206",
+    "codeName": "thi_xa_quang_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "a0cf4a1e-e6d3-4d25-83b7-9020c7be9f67",
+    "name": "Huyện Cô Tô",
+    "code": "207",
+    "codeName": "huyen_co_to",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "14583001-db16-4bbd-bde1-4292fb1857d5"
+  },
+  {
+    "id": "bc7b41ee-8f9f-49a3-91d1-3acddba6465d",
+    "name": "Thành phố Bắc Giang",
+    "code": "213",
+    "codeName": "thanh_pho_bac_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "49d1aaee-7a8b-4375-aa19-8662e41de3b3",
+    "name": "Huyện Yên Thế",
+    "code": "215",
+    "codeName": "huyen_yen_the",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "fd88ec7f-6152-4d54-98d1-5115d79aa9cf",
+    "name": "Huyện Tân Yên",
+    "code": "216",
+    "codeName": "huyen_tan_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "4d9caad5-6697-49ae-8cef-e7fd6f357aaf",
+    "name": "Huyện Lạng Giang",
+    "code": "217",
+    "codeName": "huyen_lang_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "47da8141-0668-4989-bcd2-069e808e2c1d",
+    "name": "Huyện Lục Nam",
+    "code": "218",
+    "codeName": "huyen_luc_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "6763fb05-3228-4faa-bf5d-029d2d60bd2a",
+    "name": "Huyện Lục Ngạn",
+    "code": "219",
+    "codeName": "huyen_luc_ngan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "d50d8e9d-bb04-4604-8292-45a33d5cc360",
+    "name": "Huyện Sơn Động",
+    "code": "220",
+    "codeName": "huyen_son_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "1df53340-6ce0-480f-ae48-6915a7e45ff4",
+    "name": "Thị xã Việt Yên",
+    "code": "222",
+    "codeName": "thi_xa_viet_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "443e544d-6f9a-4dca-897e-7fc095a3447c",
+    "name": "Huyện Hiệp Hòa",
+    "code": "223",
+    "codeName": "huyen_hiep_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "1ab8ed93-91c6-4c65-a6e9-4758e2912116",
+    "name": "Thị xã Chũ",
+    "code": "224",
+    "codeName": "thi_xa_chu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c965ff97-4504-4d57-8b6c-162013aa160d"
+  },
+  {
+    "id": "ed52e475-7815-415b-8795-4cf7baa2b391",
+    "name": "Thành phố Việt Trì",
+    "code": "227",
+    "codeName": "thanh_pho_viet_tri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "4070bcee-a638-49e9-91e7-f52fa5a1806b",
+    "name": "Thị xã Phú Thọ",
+    "code": "228",
+    "codeName": "thi_xa_phu_tho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "d367aa3f-2131-45dd-84af-2f175b519f3c",
+    "name": "Huyện Đoan Hùng",
+    "code": "230",
+    "codeName": "huyen_doan_hung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "48b524bb-c82d-4a54-a88d-a30512a44444",
+    "name": "Huyện Hạ Hoà",
+    "code": "231",
+    "codeName": "huyen_ha_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "0f8b7868-2836-443e-acbd-712934e66999",
+    "name": "Huyện Thanh Ba",
+    "code": "232",
+    "codeName": "huyen_thanh_ba",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "94ed37a1-8e56-462b-8bc9-7e6e1379651f",
+    "name": "Huyện Phù Ninh",
+    "code": "233",
+    "codeName": "huyen_phu_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "6f6814aa-b728-4a82-8b47-898d1bdd83ef",
+    "name": "Huyện Yên Lập",
+    "code": "234",
+    "codeName": "huyen_yen_lap",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "4d1bf0fd-28ca-475e-9dfe-37422532f2e3",
+    "name": "Huyện Cẩm Khê",
+    "code": "235",
+    "codeName": "huyen_cam_khe",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "6f5b33fb-7590-4792-b1a8-d05e65adbec3",
+    "name": "Huyện Tam Nông",
+    "code": "236",
+    "codeName": "huyen_tam_nong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "6919278e-f0e9-4586-a63b-3f66052587ed",
+    "name": "Huyện Lâm Thao",
+    "code": "237",
+    "codeName": "huyen_lam_thao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "67d563a4-f7c8-472b-bc1a-a31450ca8b81",
+    "name": "Huyện Thanh Sơn",
+    "code": "238",
+    "codeName": "huyen_thanh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "ba6a35ff-872c-4074-a0e5-d9fbb66cbc83",
+    "name": "Huyện Thanh Thuỷ",
+    "code": "239",
+    "codeName": "huyen_thanh_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "8b0153fe-09be-4860-8a0e-44e645378f8e",
+    "name": "Huyện Tân Sơn",
+    "code": "240",
+    "codeName": "huyen_tan_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fd72b3e9-7fbe-4ff4-a3e7-f113eeaf9a8a"
+  },
+  {
+    "id": "ae680c35-2cf0-4b6c-92f0-64609b60f718",
+    "name": "Thành phố Vĩnh Yên",
+    "code": "243",
+    "codeName": "thanh_pho_vinh_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "f3f2793b-e556-4244-a4cd-26733742b51f",
+    "name": "Thành phố Phúc Yên",
+    "code": "244",
+    "codeName": "thanh_pho_phuc_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "48814e00-2a7f-497a-a3f1-5c0487fbb307",
+    "name": "Huyện Lập Thạch",
+    "code": "246",
+    "codeName": "huyen_lap_thach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "c2ccd0c1-20b8-41e4-9825-ddf6dad6f09d",
+    "name": "Huyện Tam Dương",
+    "code": "247",
+    "codeName": "huyen_tam_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "2330c012-4ac3-4329-b076-89ccb26dee29",
+    "name": "Huyện Tam Đảo",
+    "code": "248",
+    "codeName": "huyen_tam_dao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "c7a179c3-a98d-43c8-bcca-a4ec6faac55f",
+    "name": "Huyện Bình Xuyên",
+    "code": "249",
+    "codeName": "huyen_binh_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "7c145dc2-fc5c-4c36-9b38-e79641df62f9",
+    "name": "Huyện Yên Lạc",
+    "code": "251",
+    "codeName": "huyen_yen_lac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "c870db8e-bb4e-4abd-9a9a-93ccf0849803",
+    "name": "Huyện Vĩnh Tường",
+    "code": "252",
+    "codeName": "huyen_vinh_tuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "134387b4-bcc3-4116-b7b3-25e6a90c436b",
+    "name": "Huyện Sông Lô",
+    "code": "253",
+    "codeName": "huyen_song_lo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c8be5f48-d37d-4855-8a52-e53e63e4a525"
+  },
+  {
+    "id": "2f676781-cd98-4a5a-9d85-e5924d9062c3",
+    "name": "Thành phố Bắc Ninh",
+    "code": "256",
+    "codeName": "thanh_pho_bac_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "d00d3583-d0d2-4def-b5c8-8b367590f02c",
+    "name": "Huyện Yên Phong",
+    "code": "258",
+    "codeName": "huyen_yen_phong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "2b8c5632-1bd2-42c0-b530-34b673aea944",
+    "name": "Thị xã Quế Võ",
+    "code": "259",
+    "codeName": "thi_xa_que_vo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "37bbf19f-e99f-4f55-98f0-f8b16eb90eef",
+    "name": "Huyện Tiên Du",
+    "code": "260",
+    "codeName": "huyen_tien_du",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "171f2691-af26-4b0c-a390-7b0c8427db9b",
+    "name": "Thành phố Từ Sơn",
+    "code": "261",
+    "codeName": "thanh_pho_tu_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "a7077609-e69c-4508-b2d9-9c2b43593e7b",
+    "name": "Thị xã Thuận Thành",
+    "code": "262",
+    "codeName": "thi_xa_thuan_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "3b2c1653-bbd1-4b51-8aca-923326f9765a",
+    "name": "Huyện Gia Bình",
+    "code": "263",
+    "codeName": "huyen_gia_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "292d2d03-cc80-4ec0-a734-91dda1ff46a5",
+    "name": "Huyện Lương Tài",
+    "code": "264",
+    "codeName": "huyen_luong_tai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "dd71b61b-a39e-4c2b-a748-4646c6bd1eb5"
+  },
+  {
+    "id": "c1175b25-abe4-42a4-abee-2256e045d475",
+    "name": "Thành phố Hải Dương",
+    "code": "288",
+    "codeName": "thanh_pho_hai_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "b300c9c2-7303-46d0-8b15-f5c9b17b6afb",
+    "name": "Thành phố Chí Linh",
+    "code": "290",
+    "codeName": "thanh_pho_chi_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "1b14f32e-01d8-48ae-a37d-710adc0bd6b5",
+    "name": "Huyện Nam Sách",
+    "code": "291",
+    "codeName": "huyen_nam_sach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "371714f8-b803-49ee-ab5e-c62ef774f45b",
+    "name": "Thị xã Kinh Môn",
+    "code": "292",
+    "codeName": "thi_xa_kinh_mon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "e431c18c-a87a-4b14-914e-c881e58f39e0",
+    "name": "Huyện Kim Thành",
+    "code": "293",
+    "codeName": "huyen_kim_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "a84c5a4b-3dde-42aa-9a9a-cce9964c8a89",
+    "name": "Huyện Thanh Hà",
+    "code": "294",
+    "codeName": "huyen_thanh_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "a91eb0b0-4425-41c7-bd66-3c90e17a82be",
+    "name": "Huyện Cẩm Giàng",
+    "code": "295",
+    "codeName": "huyen_cam_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "a04c8686-cae2-4808-a582-73aee970c1d2",
+    "name": "Huyện Bình Giang",
+    "code": "296",
+    "codeName": "huyen_binh_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "f814019e-0ee8-41b8-9d37-24765c2ced36",
+    "name": "Huyện Gia Lộc",
+    "code": "297",
+    "codeName": "huyen_gia_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "830710a4-a358-417f-bda2-02419b96eaac",
+    "name": "Huyện Tứ Kỳ",
+    "code": "298",
+    "codeName": "huyen_tu_ky",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "ef6f72f1-4803-409d-b572-6a3ace813b68",
+    "name": "Huyện Ninh Giang",
+    "code": "299",
+    "codeName": "huyen_ninh_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "d9fa3e4b-919d-4221-bd83-567c50676db8",
+    "name": "Huyện Thanh Miện",
+    "code": "300",
+    "codeName": "huyen_thanh_mien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "670a25e4-f8b7-4424-9ce0-e2a8dab83d6a"
+  },
+  {
+    "id": "1fab54cf-70d4-4a9c-8d31-8360b8fa57a8",
+    "name": "Quận Hồng Bàng",
+    "code": "303",
+    "codeName": "quan_hong_bang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "6e7c25b7-dbbc-4898-aa03-cf07925a7feb",
+    "name": "Quận Ngô Quyền",
+    "code": "304",
+    "codeName": "quan_ngo_quyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "312fb150-a603-4c9f-b416-b158d3c8016f",
+    "name": "Quận Lê Chân",
+    "code": "305",
+    "codeName": "quan_le_chan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "a83cece6-5a12-478a-b0ce-712442554547",
+    "name": "Quận Hải An",
+    "code": "306",
+    "codeName": "quan_hai_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "e9339dc1-b60e-46ec-a46d-a335f5fd6f05",
+    "name": "Quận Kiến An",
+    "code": "307",
+    "codeName": "quan_kien_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "8b230295-32b2-4103-b9fd-e4279448032c",
+    "name": "Quận Đồ Sơn",
+    "code": "308",
+    "codeName": "quan_do_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "944fc9d7-167e-4754-b179-151f71992235",
+    "name": "Quận Dương Kinh",
+    "code": "309",
+    "codeName": "quan_duong_kinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "f9ed4455-a8b0-484a-ac32-ad66e254e4ac",
+    "name": "Thành phố Thuỷ Nguyên",
+    "code": "311",
+    "codeName": "thanh_pho_thuy_nguyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "ac4bbefa-53a5-4a0b-9313-bce0001044db",
+    "name": "Quận An Dương",
+    "code": "312",
+    "codeName": "quan_an_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "b1fc9a82-7a71-4646-946e-dcf52dca65dc",
+    "name": "Huyện An Lão",
+    "code": "313",
+    "codeName": "huyen_an_lao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "051cf29d-0dc1-4e3e-980e-c72fca39f46d",
+    "name": "Huyện Kiến Thuỵ",
+    "code": "314",
+    "codeName": "huyen_kien_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "b6ea4bc6-1416-484a-946d-77d1c1126b13",
+    "name": "Huyện Tiên Lãng",
+    "code": "315",
+    "codeName": "huyen_tien_lang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "2cc274f3-dd6d-4924-a241-41da50db73bd",
+    "name": "Huyện Vĩnh Bảo",
+    "code": "316",
+    "codeName": "huyen_vinh_bao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "2c35f4cd-6b0a-403a-99e2-f2bc82b12142",
+    "name": "Huyện Cát Hải",
+    "code": "317",
+    "codeName": "huyen_cat_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "8703cb2c-1c8c-4535-8620-3420af61fb2f",
+    "name": "Huyện Bạch Long Vĩ",
+    "code": "318",
+    "codeName": "huyen_bach_long_vi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "600690b8-aa7f-4faa-8e3c-1dd76c556185"
+  },
+  {
+    "id": "7e606560-c50d-4f81-9213-13d9b062d072",
+    "name": "Thành phố Hưng Yên",
+    "code": "323",
+    "codeName": "thanh_pho_hung_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "fba886d7-189c-4ef2-b213-0e24449d6c03",
+    "name": "Huyện Văn Lâm",
+    "code": "325",
+    "codeName": "huyen_van_lam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "41fbf552-cb54-4d63-830f-2358274d2a11",
+    "name": "Huyện Văn Giang",
+    "code": "326",
+    "codeName": "huyen_van_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "e6369392-12d2-4d9c-b933-4c74d73cd273",
+    "name": "Huyện Yên Mỹ",
+    "code": "327",
+    "codeName": "huyen_yen_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "fd7772fc-538e-4b7b-823b-db05d97643eb",
+    "name": "Thị xã Mỹ Hào",
+    "code": "328",
+    "codeName": "thi_xa_my_hao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "fa605b69-b163-42d2-a4a6-7455fd2dd329",
+    "name": "Huyện Ân Thi",
+    "code": "329",
+    "codeName": "huyen_an_thi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "1bfc1fd3-9d53-4d97-92e7-8ebf8580a3a1",
+    "name": "Huyện Khoái Châu",
+    "code": "330",
+    "codeName": "huyen_khoai_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "3d3bdc6d-8e11-4898-acbc-e34014da6ae0",
+    "name": "Huyện Kim Động",
+    "code": "331",
+    "codeName": "huyen_kim_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "7982ea80-40c8-4ec3-8e26-3e93f1aca05b",
+    "name": "Huyện Tiên Lữ",
+    "code": "332",
+    "codeName": "huyen_tien_lu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "6cb2618d-9c98-4299-a2f4-0af0318f0b51",
+    "name": "Huyện Phù Cừ",
+    "code": "333",
+    "codeName": "huyen_phu_cu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2e63651a-3541-4f95-af47-5efc19739246"
+  },
+  {
+    "id": "17a86bc0-ae99-4fb9-97a0-16ba46c48c5f",
+    "name": "Thành phố Thái Bình",
+    "code": "336",
+    "codeName": "thanh_pho_thai_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "cb049bb9-ff5e-432a-9fcc-10d31cd8b01d",
+    "name": "Huyện Quỳnh Phụ",
+    "code": "338",
+    "codeName": "huyen_quynh_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "cab41dd5-34a7-42a9-9367-38ba73c76fd2",
+    "name": "Huyện Hưng Hà",
+    "code": "339",
+    "codeName": "huyen_hung_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "3d200fbd-b2c4-49bd-9174-60123bcaba9c",
+    "name": "Huyện Đông Hưng",
+    "code": "340",
+    "codeName": "huyen_dong_hung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "6ff8c6a3-825c-4cbb-ae7f-91f3898647c5",
+    "name": "Huyện Thái Thụy",
+    "code": "341",
+    "codeName": "huyen_thai_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "bf8f06d6-2f8d-417e-8c7f-8a88317de992",
+    "name": "Huyện Tiền Hải",
+    "code": "342",
+    "codeName": "huyen_tien_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "b7f90a1d-381d-4374-8e94-3db05e1c38fb",
+    "name": "Huyện Kiến Xương",
+    "code": "343",
+    "codeName": "huyen_kien_xuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "6c621f23-1fef-41b8-8713-1524944b05fa",
+    "name": "Huyện Vũ Thư",
+    "code": "344",
+    "codeName": "huyen_vu_thu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "396fc258-63f5-45fd-abf4-f80a855501e7"
+  },
+  {
+    "id": "e1786785-12ec-4fae-bc3c-db1756a371ba",
+    "name": "Thành phố Phủ Lý",
+    "code": "347",
+    "codeName": "thanh_pho_phu_ly",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "c8ea9169-6c4e-477e-b4e1-2d5e50b79992",
+    "name": "Thị xã Duy Tiên",
+    "code": "349",
+    "codeName": "thi_xa_duy_tien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "2e68839a-ee0b-49f6-9f31-ac5853b18519",
+    "name": "Thị xã Kim Bảng",
+    "code": "350",
+    "codeName": "thi_xa_kim_bang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "d9fb41b4-0821-4e87-b5db-5b651df8a7a8",
+    "name": "Huyện Thanh Liêm",
+    "code": "351",
+    "codeName": "huyen_thanh_liem",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "2c13d43d-3b6b-438e-93a5-43011c7c70ea",
+    "name": "Huyện Bình Lục",
+    "code": "352",
+    "codeName": "huyen_binh_luc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "06c7103e-3363-4829-96c9-ac4e82de17fc",
+    "name": "Huyện Lý Nhân",
+    "code": "353",
+    "codeName": "huyen_ly_nhan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "35ad5576-2897-4f31-aac6-c5e00b83c19a"
+  },
+  {
+    "id": "cedea60f-450b-4f9b-8c25-ca901538af7b",
+    "name": "Thành phố Nam Định",
+    "code": "356",
+    "codeName": "thanh_pho_nam_dinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "d4ce5913-c5b3-47c2-a781-ef3ef0aa4cf5",
+    "name": "Huyện Vụ Bản",
+    "code": "359",
+    "codeName": "huyen_vu_ban",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "7ad9fb05-dfe7-4300-b682-c4700a386fe6",
+    "name": "Huyện Ý Yên",
+    "code": "360",
+    "codeName": "huyen_y_yen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "5c89122d-fe5b-4464-828c-2efbe48ead37",
+    "name": "Huyện Nghĩa Hưng",
+    "code": "361",
+    "codeName": "huyen_nghia_hung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "bc0d0892-ca9f-4363-bbfc-35f30dd9425c",
+    "name": "Huyện Nam Trực",
+    "code": "362",
+    "codeName": "huyen_nam_truc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "200810cc-fd41-418e-acba-92dc4635ac3e",
+    "name": "Huyện Trực Ninh",
+    "code": "363",
+    "codeName": "huyen_truc_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "685e3a51-a70e-4936-8d4e-75064870871c",
+    "name": "Huyện Xuân Trường",
+    "code": "364",
+    "codeName": "huyen_xuan_truong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "e92aabe6-8e3d-429c-9fd3-9d2f0f4e6cbd",
+    "name": "Huyện Giao Thủy",
+    "code": "365",
+    "codeName": "huyen_giao_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "446ed005-eb70-422f-9e0c-100635004760",
+    "name": "Huyện Hải Hậu",
+    "code": "366",
+    "codeName": "huyen_hai_hau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "95a9c000-a88e-4bb3-bc7a-8e77ac962057"
+  },
+  {
+    "id": "2ca773d6-f34b-4107-b115-ca7ab6b92043",
+    "name": "Thành phố Tam Điệp",
+    "code": "370",
+    "codeName": "thanh_pho_tam_diep",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "4e2d8a7a-770f-493d-adb4-c206cb624c2c",
+    "name": "Huyện Nho Quan",
+    "code": "372",
+    "codeName": "huyen_nho_quan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "9983f709-bf71-4e42-b87b-90afbd14429c",
+    "name": "Huyện Gia Viễn",
+    "code": "373",
+    "codeName": "huyen_gia_vien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "0ffeecc3-e642-4dab-badc-55373c9ebbb4",
+    "name": "Thành phố Hoa Lư",
+    "code": "374",
+    "codeName": "thanh_pho_hoa_lu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "5a25e03d-9132-4082-b2e5-b595f10b3894",
+    "name": "Huyện Yên Khánh",
+    "code": "375",
+    "codeName": "huyen_yen_khanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "1fb7728a-274d-43fd-b426-34ca76642960",
+    "name": "Huyện Kim Sơn",
+    "code": "376",
+    "codeName": "huyen_kim_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "f99a69eb-feb8-4c0f-a104-46703788f986",
+    "name": "Huyện Yên Mô",
+    "code": "377",
+    "codeName": "huyen_yen_mo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "549a8804-12bc-4fb6-93bc-5de97d118897"
+  },
+  {
+    "id": "16c6302d-36c9-4b33-894a-f7740bc9e717",
+    "name": "Thành phố Thanh Hóa",
+    "code": "380",
+    "codeName": "thanh_pho_thanh_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "41b3e48e-5732-494b-9d1b-ebafe72c2bc7",
+    "name": "Thị xã Bỉm Sơn",
+    "code": "381",
+    "codeName": "thi_xa_bim_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "f9ef48c2-0713-4b8c-9a89-cccff1b8aeba",
+    "name": "Thành phố Sầm Sơn",
+    "code": "382",
+    "codeName": "thanh_pho_sam_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "0b7edab9-ad52-4682-8e70-30e1d26d3647",
+    "name": "Huyện Mường Lát",
+    "code": "384",
+    "codeName": "huyen_muong_lat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "da25021c-d509-49a0-84bf-689e6b279963",
+    "name": "Huyện Quan Hóa",
+    "code": "385",
+    "codeName": "huyen_quan_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "5a86958e-099e-4371-b4bc-7f79785b3d90",
+    "name": "Huyện Bá Thước",
+    "code": "386",
+    "codeName": "huyen_ba_thuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "926f4c21-2f06-49e2-8f41-57e51b69669e",
+    "name": "Huyện Quan Sơn",
+    "code": "387",
+    "codeName": "huyen_quan_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "d8e64fad-d358-45a6-a363-feb2423586fd",
+    "name": "Huyện Lang Chánh",
+    "code": "388",
+    "codeName": "huyen_lang_chanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "9a220443-a4fd-4ea6-9e1c-dcf05a4d2321",
+    "name": "Huyện Ngọc Lặc",
+    "code": "389",
+    "codeName": "huyen_ngoc_lac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "f489fd71-0b75-40d4-8a39-8b834dc952f7",
+    "name": "Huyện Cẩm Thủy",
+    "code": "390",
+    "codeName": "huyen_cam_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "2ee6ec5a-4413-4334-9c57-1037e7c09e0c",
+    "name": "Huyện Thạch Thành",
+    "code": "391",
+    "codeName": "huyen_thach_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "41971a81-6f43-409e-bcea-be5d5c88fba9",
+    "name": "Huyện Hà Trung",
+    "code": "392",
+    "codeName": "huyen_ha_trung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "de9e99af-78a9-4488-8bc5-83ccbb113f7e",
+    "name": "Huyện Vĩnh Lộc",
+    "code": "393",
+    "codeName": "huyen_vinh_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "bd0ee670-5fb8-4c05-854a-0ef2b64556ce",
+    "name": "Huyện Yên Định",
+    "code": "394",
+    "codeName": "huyen_yen_dinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "1794572f-5bbc-4e2c-8598-d44fb6cbd69d",
+    "name": "Huyện Thọ Xuân",
+    "code": "395",
+    "codeName": "huyen_tho_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "a282aa7f-1428-4210-927a-0e5cd2cfbdd6",
+    "name": "Huyện Thường Xuân",
+    "code": "396",
+    "codeName": "huyen_thuong_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "395f2ebd-1703-48db-867f-28c143d09f18",
+    "name": "Huyện Triệu Sơn",
+    "code": "397",
+    "codeName": "huyen_trieu_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "0abe53d9-1e86-4208-b514-3f88b3b164e9",
+    "name": "Huyện Thiệu Hóa",
+    "code": "398",
+    "codeName": "huyen_thieu_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "c078174b-a0ed-447f-86fa-1f992f7d2f93",
+    "name": "Huyện Hoằng Hóa",
+    "code": "399",
+    "codeName": "huyen_hoang_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "87961b5b-3669-4910-a376-9e4d25419c5e",
+    "name": "Huyện Hậu Lộc",
+    "code": "400",
+    "codeName": "huyen_hau_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "93151f64-5a54-42f8-8ff9-d7a0e55f2797",
+    "name": "Huyện Nga Sơn",
+    "code": "401",
+    "codeName": "huyen_nga_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "6dcfeb0f-ea4b-4e62-9849-b889f5608e7a",
+    "name": "Huyện Như Xuân",
+    "code": "402",
+    "codeName": "huyen_nhu_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "da103f79-4763-4b12-a705-f3dba13ce9b1",
+    "name": "Huyện Như Thanh",
+    "code": "403",
+    "codeName": "huyen_nhu_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "3897a7d3-e21c-4768-a684-db9c20ccc627",
+    "name": "Huyện Nông Cống",
+    "code": "404",
+    "codeName": "huyen_nong_cong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "d142d361-3724-4c79-9116-e6962c25a445",
+    "name": "Huyện Quảng Xương",
+    "code": "406",
+    "codeName": "huyen_quang_xuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "9ec0f131-d40f-4946-a93b-d42ae1a15b3a",
+    "name": "Thị xã Nghi Sơn",
+    "code": "407",
+    "codeName": "thi_xa_nghi_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ca2067c-1fe6-4d18-aeb0-e6e27d714c68"
+  },
+  {
+    "id": "cb1a8046-0c8a-4269-b656-ed95d139805b",
+    "name": "Thành phố Vinh",
+    "code": "412",
+    "codeName": "thanh_pho_vinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "f26b789c-8491-48ad-9abe-fa5bc861b7a0",
+    "name": "Thị xã Thái Hoà",
+    "code": "414",
+    "codeName": "thi_xa_thai_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "b7e50104-d781-4275-b256-c79298ee7e90",
+    "name": "Huyện Quế Phong",
+    "code": "415",
+    "codeName": "huyen_que_phong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "c31865bd-d184-4cc5-b6e4-37adb7cf4e89",
+    "name": "Huyện Quỳ Châu",
+    "code": "416",
+    "codeName": "huyen_quy_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "67796e17-2599-4f03-96ef-4f544ddc34de",
+    "name": "Huyện Kỳ Sơn",
+    "code": "417",
+    "codeName": "huyen_ky_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "830b208b-19fa-4671-94af-85cd7a2aba75",
+    "name": "Huyện Tương Dương",
+    "code": "418",
+    "codeName": "huyen_tuong_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "209f51cb-a8c2-4c03-b918-fc9988fa6185",
+    "name": "Huyện Nghĩa Đàn",
+    "code": "419",
+    "codeName": "huyen_nghia_dan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "508b9f6f-2476-4e29-963f-d399234ecbe4",
+    "name": "Huyện Quỳ Hợp",
+    "code": "420",
+    "codeName": "huyen_quy_hop",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "c12f728a-7c53-445e-b975-6927f9f4ec77",
+    "name": "Huyện Quỳnh Lưu",
+    "code": "421",
+    "codeName": "huyen_quynh_luu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "ce635231-fdd1-40d5-9d14-8a3edc431b55",
+    "name": "Huyện Con Cuông",
+    "code": "422",
+    "codeName": "huyen_con_cuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "5eb435ac-c68f-4385-b39a-29ac84325bc3",
+    "name": "Huyện Tân Kỳ",
+    "code": "423",
+    "codeName": "huyen_tan_ky",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "a85de78b-968f-42f8-9c0a-877b7e17318b",
+    "name": "Huyện Anh Sơn",
+    "code": "424",
+    "codeName": "huyen_anh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "297c9b80-370d-4973-95cf-0e424bb976a7",
+    "name": "Huyện Diễn Châu",
+    "code": "425",
+    "codeName": "huyen_dien_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "e1b3fc6d-56c1-4878-9c7c-f1a9f6f336a5",
+    "name": "Huyện Yên Thành",
+    "code": "426",
+    "codeName": "huyen_yen_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "e79d6faf-6828-43a8-8e19-0b5a7ff50ca7",
+    "name": "Huyện Đô Lương",
+    "code": "427",
+    "codeName": "huyen_do_luong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "7b92b581-50c7-4e56-924e-68a21363e7e2",
+    "name": "Huyện Thanh Chương",
+    "code": "428",
+    "codeName": "huyen_thanh_chuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "d38a00c9-493f-4fee-a428-bd0a2f23a7ed",
+    "name": "Huyện Nghi Lộc",
+    "code": "429",
+    "codeName": "huyen_nghi_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "4007e073-6a0d-46cf-88f6-e0c10c786b0a",
+    "name": "Huyện Nam Đàn",
+    "code": "430",
+    "codeName": "huyen_nam_dan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "c59a0632-8853-4683-87de-5f4cd67d7b78",
+    "name": "Huyện Hưng Nguyên",
+    "code": "431",
+    "codeName": "huyen_hung_nguyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "74fa26fc-9d43-40c8-bafb-e3617820b08f",
+    "name": "Thị xã Hoàng Mai",
+    "code": "432",
+    "codeName": "thi_xa_hoang_mai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0b317bda-883c-49ba-886b-b90700c2ef93"
+  },
+  {
+    "id": "64ed5efe-d7af-407e-84bc-9f45beef62b5",
+    "name": "Thành phố Hà Tĩnh",
+    "code": "436",
+    "codeName": "thanh_pho_ha_tinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "811fade8-a921-4e6c-8a2b-b0e299958580",
+    "name": "Thị xã Hồng Lĩnh",
+    "code": "437",
+    "codeName": "thi_xa_hong_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "b3847a35-0f65-4901-878a-52d8be9a7e00",
+    "name": "Huyện Hương Sơn",
+    "code": "439",
+    "codeName": "huyen_huong_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "67d722aa-3c7a-46b5-81de-159d3073a6c5",
+    "name": "Huyện Đức Thọ",
+    "code": "440",
+    "codeName": "huyen_duc_tho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "df381d4c-06aa-4d3c-b75c-cf2af522108b",
+    "name": "Huyện Vũ Quang",
+    "code": "441",
+    "codeName": "huyen_vu_quang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "3c50ac13-7773-4473-a8b6-6a7682e0a5c0",
+    "name": "Huyện Nghi Xuân",
+    "code": "442",
+    "codeName": "huyen_nghi_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "136bf3dd-e891-4aab-9187-cadbfe7e31f4",
+    "name": "Huyện Can Lộc",
+    "code": "443",
+    "codeName": "huyen_can_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "8f91c053-2c1a-4a82-9bdd-d790f18a39cd",
+    "name": "Huyện Hương Khê",
+    "code": "444",
+    "codeName": "huyen_huong_khe",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "c00add86-9e75-4d4c-a560-a5f723ca284a",
+    "name": "Huyện Thạch Hà",
+    "code": "445",
+    "codeName": "huyen_thach_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "48b40854-bd9a-4c85-8da4-1fec84057179",
+    "name": "Huyện Cẩm Xuyên",
+    "code": "446",
+    "codeName": "huyen_cam_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "5e97aca7-7f01-44a4-9fdd-3b461bc52679",
+    "name": "Huyện Kỳ Anh",
+    "code": "447",
+    "codeName": "huyen_ky_anh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "2584416c-93d3-468d-9b2d-b2bcf4d974a9",
+    "name": "Thị xã Kỳ Anh",
+    "code": "449",
+    "codeName": "thi_xa_ky_anh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6e084ae7-06b9-4a75-a334-a608dc0f49bb"
+  },
+  {
+    "id": "a1af5911-a527-4a70-8857-469b67cc72a6",
+    "name": "Thành Phố Đồng Hới",
+    "code": "450",
+    "codeName": "thanh_pho_dong_hoi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "8f6cb40a-a24f-4688-a47c-d3b5c8d722c6",
+    "name": "Huyện Minh Hóa",
+    "code": "452",
+    "codeName": "huyen_minh_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "50c31cef-5fb2-4134-83a3-7f042a6c03cd",
+    "name": "Huyện Tuyên Hóa",
+    "code": "453",
+    "codeName": "huyen_tuyen_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "b72cc5f3-afa7-446a-a02f-bc285ab442f1",
+    "name": "Huyện Quảng Trạch",
+    "code": "454",
+    "codeName": "huyen_quang_trach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "40acb0cb-6ac3-40a8-a4cf-57d2d5a3a859",
+    "name": "Huyện Bố Trạch",
+    "code": "455",
+    "codeName": "huyen_bo_trach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "f0644b21-6d10-445b-9482-91ae7e5b982c",
+    "name": "Huyện Quảng Ninh",
+    "code": "456",
+    "codeName": "huyen_quang_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "9d2fbb02-43b2-4a5c-a27e-528e49b8a2e9",
+    "name": "Huyện Lệ Thủy",
+    "code": "457",
+    "codeName": "huyen_le_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "8d50501d-4ada-4bf1-b1bb-e31293d1bb93",
+    "name": "Thị xã Ba Đồn",
+    "code": "458",
+    "codeName": "thi_xa_ba_don",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0a3047e5-ecc4-4e20-82ed-0e1b327c3fdf"
+  },
+  {
+    "id": "f020cfad-d198-4351-bb7e-7eadcd40f53e",
+    "name": "Thành phố Đông Hà",
+    "code": "461",
+    "codeName": "thanh_pho_dong_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "c98bc87c-82c4-44c6-9dc4-66f92cee4498",
+    "name": "Thị xã Quảng Trị",
+    "code": "462",
+    "codeName": "thi_xa_quang_tri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "5f086414-8187-4791-82e8-64b3fe8b9c31",
+    "name": "Huyện Vĩnh Linh",
+    "code": "464",
+    "codeName": "huyen_vinh_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "d62d533e-5862-40e7-b48e-787bfd07ae39",
+    "name": "Huyện Hướng Hóa",
+    "code": "465",
+    "codeName": "huyen_huong_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "5227a63a-fee7-4aec-b894-46e9c411c875",
+    "name": "Huyện Gio Linh",
+    "code": "466",
+    "codeName": "huyen_gio_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "d352690c-cc52-49d3-8e44-5a7dfa6633b7",
+    "name": "Huyện Đa Krông",
+    "code": "467",
+    "codeName": "huyen_da_krong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "a21ec78f-0d7d-4aa2-b5e7-f3f00322c755",
+    "name": "Huyện Cam Lộ",
+    "code": "468",
+    "codeName": "huyen_cam_lo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "19a1e35a-b510-40e6-947a-e58c6da10d66",
+    "name": "Huyện Triệu Phong",
+    "code": "469",
+    "codeName": "huyen_trieu_phong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "801367ea-4e2a-41cb-b028-d3f172744751",
+    "name": "Huyện Hải Lăng",
+    "code": "470",
+    "codeName": "huyen_hai_lang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "3163652a-5221-4e62-a82d-b00ee32ea217",
+    "name": "Huyện Cồn Cỏ",
+    "code": "471",
+    "codeName": "huyen_con_co",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "7641eef8-ff7e-4aa2-9493-442da5a5065d"
+  },
+  {
+    "id": "d137310d-9117-4141-8fd3-70f204ef9a7d",
+    "name": "Quận Thuận Hóa",
+    "code": "474",
+    "codeName": "quan_thuan_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "9568907f-b235-4ccc-b5cc-fbafebbf3162",
+    "name": "Quận Phú Xuân",
+    "code": "475",
+    "codeName": "quan_phu_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "06d8e9e9-8550-4060-9467-c59371aa235d",
+    "name": "Thị xã Phong Điền",
+    "code": "476",
+    "codeName": "thi_xa_phong_dien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "7552f53e-d549-40f8-9d90-cc6bf2559fb9",
+    "name": "Huyện Quảng Điền",
+    "code": "477",
+    "codeName": "huyen_quang_dien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "eef61235-430e-4811-8c85-d329983040ab",
+    "name": "Huyện Phú Vang",
+    "code": "478",
+    "codeName": "huyen_phu_vang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "01a5f5d8-fa71-4686-b39f-c75b321e9a9f",
+    "name": "Thị xã Hương Thủy",
+    "code": "479",
+    "codeName": "thi_xa_huong_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "3ff9667f-5556-42cb-bdbb-f232ed6a4cc7",
+    "name": "Thị xã Hương Trà",
+    "code": "480",
+    "codeName": "thi_xa_huong_tra",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "89bc98e8-a611-459d-90b7-fb37f51be578",
+    "name": "Huyện A Lưới",
+    "code": "481",
+    "codeName": "huyen_a_luoi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "c5c65ad8-7506-4876-826f-9b6415e9720d",
+    "name": "Huyện Phú Lộc",
+    "code": "482",
+    "codeName": "huyen_phu_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ec00324-9726-4750-a584-03403055f338"
+  },
+  {
+    "id": "f5df45c1-b961-46f9-b6a2-33b3096370f4",
+    "name": "Quận Liên Chiểu",
+    "code": "490",
+    "codeName": "quan_lien_chieu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "e220d35b-1e81-48d9-8d5a-a5f41caf9acd",
+    "name": "Quận Thanh Khê",
+    "code": "491",
+    "codeName": "quan_thanh_khe",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "5fc3cf8c-bfa3-453e-b3e6-9a0eb3f56c8a",
+    "name": "Quận Hải Châu",
+    "code": "492",
+    "codeName": "quan_hai_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "b4db1401-2665-420f-95e4-c9d95e388877",
+    "name": "Quận Sơn Trà",
+    "code": "493",
+    "codeName": "quan_son_tra",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "afb97143-160c-42dd-a631-a9433bf15378",
+    "name": "Quận Ngũ Hành Sơn",
+    "code": "494",
+    "codeName": "quan_ngu_hanh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "ed229d27-fe82-4368-bd0e-d0fba67a3956",
+    "name": "Quận Cẩm Lệ",
+    "code": "495",
+    "codeName": "quan_cam_le",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "9c0b7805-ea3c-46d3-8111-c6bc7ad3aae1",
+    "name": "Huyện Hòa Vang",
+    "code": "497",
+    "codeName": "huyen_hoa_vang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "032821b3-5e5a-4d87-9640-df34a5a98600",
+    "name": "Huyện Hoàng Sa",
+    "code": "498",
+    "codeName": "huyen_hoang_sa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1a10848a-81fb-4672-9120-0667abe36b0c"
+  },
+  {
+    "id": "3145a4d2-8610-40a7-a7b1-81740e80038a",
+    "name": "Thành phố Tam Kỳ",
+    "code": "502",
+    "codeName": "thanh_pho_tam_ky",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "03d3ad8e-42fd-4df7-9e2d-f08e46435f05",
+    "name": "Thành phố Hội An",
+    "code": "503",
+    "codeName": "thanh_pho_hoi_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "62d2ba09-3922-4723-beab-9916fdda3ea5",
+    "name": "Huyện Tây Giang",
+    "code": "504",
+    "codeName": "huyen_tay_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "f51f2bfd-90ff-4cfe-a540-28d6f7271a7a",
+    "name": "Huyện Đông Giang",
+    "code": "505",
+    "codeName": "huyen_dong_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "0dc21e6a-39ce-4e2d-bf96-be16bdf454bc",
+    "name": "Huyện Đại Lộc",
+    "code": "506",
+    "codeName": "huyen_dai_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "df33b7e3-2ee8-44b9-8f82-6a0c5288e113",
+    "name": "Thị xã Điện Bàn",
+    "code": "507",
+    "codeName": "thi_xa_dien_ban",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "88370e86-3ea1-4653-b8c9-489f4d5cf799",
+    "name": "Huyện Duy Xuyên",
+    "code": "508",
+    "codeName": "huyen_duy_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "3fbf14c4-16ba-4f4f-8da9-e43b6147907e",
+    "name": "Huyện Quế Sơn",
+    "code": "509",
+    "codeName": "huyen_que_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "049de568-7b3a-467b-a340-01c2f04077ec",
+    "name": "Huyện Nam Giang",
+    "code": "510",
+    "codeName": "huyen_nam_giang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "246a9f24-5c53-4ff8-a95a-96ba929fa373",
+    "name": "Huyện Phước Sơn",
+    "code": "511",
+    "codeName": "huyen_phuoc_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "b04ef785-886d-4aac-ad14-34e53382933e",
+    "name": "Huyện Hiệp Đức",
+    "code": "512",
+    "codeName": "huyen_hiep_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "b72bc14a-c0a4-4113-a8e1-1240fb27daef",
+    "name": "Huyện Thăng Bình",
+    "code": "513",
+    "codeName": "huyen_thang_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "028b6caa-d26f-4571-ae8e-9880ea770bc1",
+    "name": "Huyện Tiên Phước",
+    "code": "514",
+    "codeName": "huyen_tien_phuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "2af3e933-94be-42ab-ba47-103c554b6ef2",
+    "name": "Huyện Bắc Trà My",
+    "code": "515",
+    "codeName": "huyen_bac_tra_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "64504b2b-8485-4efd-8298-2bad7e707bba",
+    "name": "Huyện Nam Trà My",
+    "code": "516",
+    "codeName": "huyen_nam_tra_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "4e53d8e0-4c10-4e46-9494-b95038726a12",
+    "name": "Huyện Núi Thành",
+    "code": "517",
+    "codeName": "huyen_nui_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "08057795-d479-4c1f-a1a0-629eddd8769a",
+    "name": "Huyện Phú Ninh",
+    "code": "518",
+    "codeName": "huyen_phu_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "d5296228-fb69-4cae-826e-70ddadebcc16"
+  },
+  {
+    "id": "9474162e-bae2-4cdb-bea7-abf2de70c321",
+    "name": "Thành phố Quảng Ngãi",
+    "code": "522",
+    "codeName": "thanh_pho_quang_ngai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "ccfd6b89-dd1e-4711-94cc-a2d9a1d7676d",
+    "name": "Huyện Bình Sơn",
+    "code": "524",
+    "codeName": "huyen_binh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "190f88d5-1bda-41c7-b83e-966d72f23f60",
+    "name": "Huyện Trà Bồng",
+    "code": "525",
+    "codeName": "huyen_tra_bong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "9d31f72d-ccf6-4847-a7e0-bd0f504f4bb4",
+    "name": "Huyện Sơn Tịnh",
+    "code": "527",
+    "codeName": "huyen_son_tinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "81bdd99b-f4fc-4409-aba3-92af2e901862",
+    "name": "Huyện Tư Nghĩa",
+    "code": "528",
+    "codeName": "huyen_tu_nghia",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "e124c92e-a9cc-4362-b905-215996bdfd0a",
+    "name": "Huyện Sơn Hà",
+    "code": "529",
+    "codeName": "huyen_son_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "8e54f817-3bc6-45c2-b07c-9acff1ed98b5",
+    "name": "Huyện Sơn Tây",
+    "code": "530",
+    "codeName": "huyen_son_tay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "17fff6e8-da8c-4e54-b40b-2946c0e5a23d",
+    "name": "Huyện Minh Long",
+    "code": "531",
+    "codeName": "huyen_minh_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "16fe867b-eb11-4713-8dd7-cc5a4a31e04a",
+    "name": "Huyện Nghĩa Hành",
+    "code": "532",
+    "codeName": "huyen_nghia_hanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "f91655fd-1f88-448a-87e6-9c1749a6ceb7",
+    "name": "Huyện Mộ Đức",
+    "code": "533",
+    "codeName": "huyen_mo_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "b1f0c6c0-6961-4cc4-8911-e4c702daeaf2",
+    "name": "Thị xã Đức Phổ",
+    "code": "534",
+    "codeName": "thi_xa_duc_pho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "0db533a1-2bc2-4ba5-8846-f72f4d317140",
+    "name": "Huyện Ba Tơ",
+    "code": "535",
+    "codeName": "huyen_ba_to",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "3c4e1368-4462-4992-a16a-492fb4141ca5",
+    "name": "Huyện Lý Sơn",
+    "code": "536",
+    "codeName": "huyen_ly_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "678ac49c-9805-49c8-957c-5cb7b6388d49"
+  },
+  {
+    "id": "7d4e50ff-cfa2-4e20-b8a5-0a306e7225bd",
+    "name": "Thành phố Quy Nhơn",
+    "code": "540",
+    "codeName": "thanh_pho_quy_nhon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "7f9078bc-1a35-4dc0-95c6-c956dec30ad2",
+    "name": "Huyện An Lão",
+    "code": "542",
+    "codeName": "huyen_an_lao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "5b8f9bb6-a2a0-4f68-87c2-61119bef3e86",
+    "name": "Thị xã Hoài Nhơn",
+    "code": "543",
+    "codeName": "thi_xa_hoai_nhon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "2d94c2a9-2035-47ac-a781-88f598f0682e",
+    "name": "Huyện Hoài Ân",
+    "code": "544",
+    "codeName": "huyen_hoai_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "b2a7e711-6f89-4e24-b64e-99e2ad4699c5",
+    "name": "Huyện Phù Mỹ",
+    "code": "545",
+    "codeName": "huyen_phu_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "e3be8e33-9307-49a2-8052-70ba9c382e60",
+    "name": "Huyện Vĩnh Thạnh",
+    "code": "546",
+    "codeName": "huyen_vinh_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "9b31fd5e-ea06-4b74-93cb-ab08e3cb2e6d",
+    "name": "Huyện Tây Sơn",
+    "code": "547",
+    "codeName": "huyen_tay_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "8147c68b-26a4-4b9e-aec1-dc319147e144",
+    "name": "Huyện Phù Cát",
+    "code": "548",
+    "codeName": "huyen_phu_cat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "21d73f40-6712-41e0-ae0f-417a7fd2b39b",
+    "name": "Thị xã An Nhơn",
+    "code": "549",
+    "codeName": "thi_xa_an_nhon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "8e3e52d0-9a15-40c2-943d-1ad5d4c1727b",
+    "name": "Huyện Tuy Phước",
+    "code": "550",
+    "codeName": "huyen_tuy_phuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "ca7c662b-9a10-4b32-8723-aaceb62197c3",
+    "name": "Huyện Vân Canh",
+    "code": "551",
+    "codeName": "huyen_van_canh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0d011a70-53ed-458c-a86d-0637d83edf06"
+  },
+  {
+    "id": "3785a247-ab90-49d1-999e-f096f8708fe7",
+    "name": "Thành phố Tuy Hoà",
+    "code": "555",
+    "codeName": "thanh_pho_tuy_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "30fa5f35-5d97-4866-88a1-d220d6aa8f68",
+    "name": "Thị xã Sông Cầu",
+    "code": "557",
+    "codeName": "thi_xa_song_cau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "6769ea7f-82b2-4458-9236-60e270d7b4b3",
+    "name": "Huyện Đồng Xuân",
+    "code": "558",
+    "codeName": "huyen_dong_xuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "d5ba740e-82e6-4e86-800f-f99ba544675f",
+    "name": "Huyện Tuy An",
+    "code": "559",
+    "codeName": "huyen_tuy_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "67a5d0e0-505e-422f-aaab-2c16204637f0",
+    "name": "Huyện Sơn Hòa",
+    "code": "560",
+    "codeName": "huyen_son_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "1f35cdba-5b27-4486-88b2-fc7d788fbdf1",
+    "name": "Huyện Sông Hinh",
+    "code": "561",
+    "codeName": "huyen_song_hinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "4a6f8714-bbcb-489d-9a10-c08d024d492e",
+    "name": "Huyện Tây Hoà",
+    "code": "562",
+    "codeName": "huyen_tay_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "be28539f-8c72-4dc2-a6a8-9c1a68a09c68",
+    "name": "Huyện Phú Hoà",
+    "code": "563",
+    "codeName": "huyen_phu_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "c3c83a95-fcb0-4b4a-8282-4f74061ff652",
+    "name": "Thị xã Đông Hòa",
+    "code": "564",
+    "codeName": "thi_xa_dong_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "adea972f-f77f-4564-b148-f3e2b1877e65"
+  },
+  {
+    "id": "0a33c224-b724-4e55-8e16-71856f15bc45",
+    "name": "Thành phố Nha Trang",
+    "code": "568",
+    "codeName": "thanh_pho_nha_trang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "8ac384a8-d5e5-4b92-a031-e7b69e5dcf7e",
+    "name": "Thành phố Cam Ranh",
+    "code": "569",
+    "codeName": "thanh_pho_cam_ranh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "0f18eccb-f356-42bb-ba09-0aef5f3d3e58",
+    "name": "Huyện Cam Lâm",
+    "code": "570",
+    "codeName": "huyen_cam_lam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "656fccab-6a0f-4025-82bd-424d440c29d6",
+    "name": "Huyện Vạn Ninh",
+    "code": "571",
+    "codeName": "huyen_van_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "45d7972e-67a3-45b3-afc0-fccd2614d5f2",
+    "name": "Thị xã Ninh Hòa",
+    "code": "572",
+    "codeName": "thi_xa_ninh_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "e50438d0-186c-4ca8-a547-08d6da279518",
+    "name": "Huyện Khánh Vĩnh",
+    "code": "573",
+    "codeName": "huyen_khanh_vinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "3a334300-9166-43ad-8984-7295580bd28e",
+    "name": "Huyện Diên Khánh",
+    "code": "574",
+    "codeName": "huyen_dien_khanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "dca476e9-58ed-4b78-801e-1f37dd4bdf39",
+    "name": "Huyện Khánh Sơn",
+    "code": "575",
+    "codeName": "huyen_khanh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "d4bbfae5-9454-47e7-80e4-8848301af202",
+    "name": "Huyện Trường Sa",
+    "code": "576",
+    "codeName": "huyen_truong_sa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "5bbf15ed-98f5-42b5-b9d2-1668eaf13330"
+  },
+  {
+    "id": "f266554d-35a5-4a06-9017-ba3fb14ca3c1",
+    "name": "Thành phố Phan Rang-Tháp Chàm",
+    "code": "582",
+    "codeName": "thanh_pho_phan_rang_thap_cham",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "d3df5ed4-bcee-4d5c-97cd-664728b14df4",
+    "name": "Huyện Bác Ái",
+    "code": "584",
+    "codeName": "huyen_bac_ai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "85a6f222-a93b-40f1-a4a9-cf117617f21d",
+    "name": "Huyện Ninh Sơn",
+    "code": "585",
+    "codeName": "huyen_ninh_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "f915fde4-85df-412c-a99e-4e71c1d8977d",
+    "name": "Huyện Ninh Hải",
+    "code": "586",
+    "codeName": "huyen_ninh_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "463f2900-c1a1-469f-bdf1-c0b89a2722e9",
+    "name": "Huyện Ninh Phước",
+    "code": "587",
+    "codeName": "huyen_ninh_phuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "625a7fa5-de4b-422e-80ff-a38bc0152073",
+    "name": "Huyện Thuận Bắc",
+    "code": "588",
+    "codeName": "huyen_thuan_bac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "9ba40321-a26b-480a-a405-3bda46c5680c",
+    "name": "Huyện Thuận Nam",
+    "code": "589",
+    "codeName": "huyen_thuan_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "2445f02d-7c6a-4666-becf-c98de4ebc575"
+  },
+  {
+    "id": "c49ad5e7-9539-4eb2-b16c-bb9c43a2bf4c",
+    "name": "Thành phố Phan Thiết",
+    "code": "593",
+    "codeName": "thanh_pho_phan_thiet",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "465067ed-8574-485f-9194-9b8176501456",
+    "name": "Thị xã La Gi",
+    "code": "594",
+    "codeName": "thi_xa_la_gi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "0bf18f66-6604-4d78-98d4-300343f1c0ad",
+    "name": "Huyện Tuy Phong",
+    "code": "595",
+    "codeName": "huyen_tuy_phong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "a8c54df9-2b4a-4944-a578-52382046cbd7",
+    "name": "Huyện Bắc Bình",
+    "code": "596",
+    "codeName": "huyen_bac_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "91c6fe1c-1d64-489d-bef0-a877ba172db4",
+    "name": "Huyện Hàm Thuận Bắc",
+    "code": "597",
+    "codeName": "huyen_ham_thuan_bac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "a129ba26-7767-49b6-bc3a-757fdbf15fde",
+    "name": "Huyện Hàm Thuận Nam",
+    "code": "598",
+    "codeName": "huyen_ham_thuan_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "8ecab944-64ff-4b26-b68a-62c08be88980",
+    "name": "Huyện Tánh Linh",
+    "code": "599",
+    "codeName": "huyen_tanh_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "682526ca-49b9-4b77-ac24-a6155c690f51",
+    "name": "Huyện Đức Linh",
+    "code": "600",
+    "codeName": "huyen_duc_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "1c7c4d4a-3041-4b43-9a42-1708ef4c511f",
+    "name": "Huyện Hàm Tân",
+    "code": "601",
+    "codeName": "huyen_ham_tan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "545cdfcb-43c0-4bc9-9292-86414e551835",
+    "name": "Huyện Phú Quí",
+    "code": "602",
+    "codeName": "huyen_phu_qui",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "fe21957b-9510-4d63-92d5-0258c60f0f24"
+  },
+  {
+    "id": "4c350874-abd3-4977-8671-ebc526c939f8",
+    "name": "Thành phố Kon Tum",
+    "code": "608",
+    "codeName": "thanh_pho_kon_tum",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "2965739e-49f6-406b-bcc4-7f068a8acc03",
+    "name": "Huyện Đắk Glei",
+    "code": "610",
+    "codeName": "huyen_dak_glei",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "93e7a9e0-1735-4978-9305-5699c4668ee9",
+    "name": "Huyện Ngọc Hồi",
+    "code": "611",
+    "codeName": "huyen_ngoc_hoi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "db2fba17-01a0-4736-98c1-e4376ffc8dd4",
+    "name": "Huyện Đắk Tô",
+    "code": "612",
+    "codeName": "huyen_dak_to",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "9fd24d6f-8b47-4fc8-bca7-e39c3f1026a6",
+    "name": "Huyện Kon Plông",
+    "code": "613",
+    "codeName": "huyen_kon_plong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "e09d5db1-67b3-4bfd-ad08-58a732e8092f",
+    "name": "Huyện Kon Rẫy",
+    "code": "614",
+    "codeName": "huyen_kon_ray",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "4bdb7d5f-39ea-45da-bd3b-7a0fe20a4bb9",
+    "name": "Huyện Đắk Hà",
+    "code": "615",
+    "codeName": "huyen_dak_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "580b8116-de89-4b0d-9b3b-c29587e98505",
+    "name": "Huyện Sa Thầy",
+    "code": "616",
+    "codeName": "huyen_sa_thay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "60653c2f-e6e0-4cab-bbdc-e11e2cdbf4a6",
+    "name": "Huyện Tu Mơ Rông",
+    "code": "617",
+    "codeName": "huyen_tu_mo_rong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "e718043f-70a3-4361-bdf1-c52152adc57e",
+    "name": "Huyện Ia H' Drai",
+    "code": "618",
+    "codeName": "huyen_ia_h_drai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e3379eb7-b548-4331-9e50-bc602f3e927d"
+  },
+  {
+    "id": "f284958a-2fe8-4aaf-84c5-af6a678d815a",
+    "name": "Thành phố Pleiku",
+    "code": "622",
+    "codeName": "thanh_pho_pleiku",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "6ebd38a9-b3b7-4a14-ac6a-bdead6a4d20e",
+    "name": "Thị xã An Khê",
+    "code": "623",
+    "codeName": "thi_xa_an_khe",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "96a0bce5-955e-4fda-836d-6293c9b77ec0",
+    "name": "Thị xã Ayun Pa",
+    "code": "624",
+    "codeName": "thi_xa_ayun_pa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "335e8647-a471-4e94-8f37-d9c4335c000e",
+    "name": "Huyện KBang",
+    "code": "625",
+    "codeName": "huyen_kbang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "df06c807-acdf-4b05-9165-1a2cbeda3270",
+    "name": "Huyện Đăk Đoa",
+    "code": "626",
+    "codeName": "huyen_dak_doa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "4e085335-ceff-4b7a-a97b-8b0e484e2983",
+    "name": "Huyện Chư Păh",
+    "code": "627",
+    "codeName": "huyen_chu_pah",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "0222d8d0-6d04-4f7b-a98b-c3f0c75516b8",
+    "name": "Huyện Ia Grai",
+    "code": "628",
+    "codeName": "huyen_ia_grai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "1c7fd933-b9a1-4475-b11b-198e7f585918",
+    "name": "Huyện Mang Yang",
+    "code": "629",
+    "codeName": "huyen_mang_yang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "84211580-6a00-453f-b699-3e10bd8a2b98",
+    "name": "Huyện Kông Chro",
+    "code": "630",
+    "codeName": "huyen_kong_chro",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "469c9e7c-cf22-4708-8261-758137cdcb3a",
+    "name": "Huyện Đức Cơ",
+    "code": "631",
+    "codeName": "huyen_duc_co",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "f3c91c59-136b-41cb-b35e-ecf5c10df3e6",
+    "name": "Huyện Chư Prông",
+    "code": "632",
+    "codeName": "huyen_chu_prong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "0b040781-b1eb-43b8-b0a6-c3d62e5b1118",
+    "name": "Huyện Chư Sê",
+    "code": "633",
+    "codeName": "huyen_chu_se",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "69cf1314-d732-41fb-91eb-0c6e9fb40581",
+    "name": "Huyện Đăk Pơ",
+    "code": "634",
+    "codeName": "huyen_dak_po",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "c62f5d7d-9b9d-4ce0-91b8-1a8ca25d16f9",
+    "name": "Huyện Ia Pa",
+    "code": "635",
+    "codeName": "huyen_ia_pa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "1bc49dd7-819f-4168-b51a-acace34c1100",
+    "name": "Huyện Krông Pa",
+    "code": "637",
+    "codeName": "huyen_krong_pa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "b222dfdc-eade-4647-8679-a010992b86e4",
+    "name": "Huyện Phú Thiện",
+    "code": "638",
+    "codeName": "huyen_phu_thien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "435b625d-404b-4f96-9d06-b5d0f8744fe3",
+    "name": "Huyện Chư Pưh",
+    "code": "639",
+    "codeName": "huyen_chu_puh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb27f2d9-2566-4383-bd69-3b2504e2f227"
+  },
+  {
+    "id": "778ab5d9-d638-420d-9c2c-5c33beda3806",
+    "name": "Thành phố Buôn Ma Thuột",
+    "code": "643",
+    "codeName": "thanh_pho_buon_ma_thuot",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "4fdb920d-5e9d-4eb1-995b-e7625de25827",
+    "name": "Thị xã Buôn Hồ",
+    "code": "644",
+    "codeName": "thi_xa_buon_ho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "956b1150-d724-4e82-850d-21ffc984c8c2",
+    "name": "Huyện Ea H'leo",
+    "code": "645",
+    "codeName": "huyen_ea_hleo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "a897b161-b1a3-49be-bb22-c780fa1d4f08",
+    "name": "Huyện Ea Súp",
+    "code": "646",
+    "codeName": "huyen_ea_sup",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "93a47b69-33f2-4a1a-b939-8677eb795960",
+    "name": "Huyện Buôn Đôn",
+    "code": "647",
+    "codeName": "huyen_buon_don",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "fc74404d-bb74-49ec-b9b5-d9c057c85f10",
+    "name": "Huyện Cư M'gar",
+    "code": "648",
+    "codeName": "huyen_cu_mgar",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "dc8260da-0378-4865-8b46-98644fe56d0b",
+    "name": "Huyện Krông Búk",
+    "code": "649",
+    "codeName": "huyen_krong_buk",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "104d987d-e806-4b13-adad-f50d4d14e098",
+    "name": "Huyện Krông Năng",
+    "code": "650",
+    "codeName": "huyen_krong_nang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "053a37b5-53ab-40f4-8cd1-66fb8ff4152f",
+    "name": "Huyện Ea Kar",
+    "code": "651",
+    "codeName": "huyen_ea_kar",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "5dbc6195-2988-47e2-82aa-6005b8abb7b2",
+    "name": "Huyện M'Đrắk",
+    "code": "652",
+    "codeName": "huyen_mdrak",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "90faca1b-f802-4c46-a8cb-b0e8381ce074",
+    "name": "Huyện Krông Bông",
+    "code": "653",
+    "codeName": "huyen_krong_bong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "72ec9c44-0e11-4867-b900-0d82d03407f5",
+    "name": "Huyện Krông Pắc",
+    "code": "654",
+    "codeName": "huyen_krong_pac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "0dc6c120-7507-4b7d-9cc9-71107189eb5d",
+    "name": "Huyện Krông A Na",
+    "code": "655",
+    "codeName": "huyen_krong_a_na",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "f7cea365-86a1-4d04-851c-6cdd3999c50d",
+    "name": "Huyện Lắk",
+    "code": "656",
+    "codeName": "huyen_lak",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "5e424c20-b4e4-4589-a38f-e18b4a524174",
+    "name": "Huyện Cư Kuin",
+    "code": "657",
+    "codeName": "huyen_cu_kuin",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "eb35e281-cbcd-4ac4-8cef-c22e1682816b"
+  },
+  {
+    "id": "c8a55a39-ecfa-45fa-b011-58de574e5aac",
+    "name": "Thành phố Gia Nghĩa",
+    "code": "660",
+    "codeName": "thanh_pho_gia_nghia",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "2e6585b3-3907-4438-a742-ec2ed00e0e38",
+    "name": "Huyện Đăk Glong",
+    "code": "661",
+    "codeName": "huyen_dak_glong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "b5c68ad8-c0fa-4f94-8cab-75ff2b8f46f9",
+    "name": "Huyện Cư Jút",
+    "code": "662",
+    "codeName": "huyen_cu_jut",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "e9a1fa0c-2921-4591-85b2-d0fd276f66fc",
+    "name": "Huyện Đắk Mil",
+    "code": "663",
+    "codeName": "huyen_dak_mil",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "2629d21c-81d0-4ad5-b137-32c670857d3a",
+    "name": "Huyện Krông Nô",
+    "code": "664",
+    "codeName": "huyen_krong_no",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "28650b8f-b465-4d7a-8549-26e9c30d9b11",
+    "name": "Huyện Đắk Song",
+    "code": "665",
+    "codeName": "huyen_dak_song",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "95add7cd-a002-43df-80f3-867f6b4dd50e",
+    "name": "Huyện Đắk R'Lấp",
+    "code": "666",
+    "codeName": "huyen_dak_rlap",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "8d024aac-a3d9-49f5-b2b4-ee8dc420feb4",
+    "name": "Huyện Tuy Đức",
+    "code": "667",
+    "codeName": "huyen_tuy_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "424077a8-a6d1-4c96-bd1f-69d4c4109b4d"
+  },
+  {
+    "id": "e50a5a1e-e583-4cb3-95fa-4cd0d1218e94",
+    "name": "Thành phố Đà Lạt",
+    "code": "672",
+    "codeName": "thanh_pho_da_lat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "43c95084-41cc-4fcb-84b9-f5e0a6c37bab",
+    "name": "Thành phố Bảo Lộc",
+    "code": "673",
+    "codeName": "thanh_pho_bao_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "f29c30c5-6c55-4317-96c3-79f4d8f607b6",
+    "name": "Huyện Đam Rông",
+    "code": "674",
+    "codeName": "huyen_dam_rong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "01b202ee-8b3a-4fcc-92a0-54d29cb4ff94",
+    "name": "Huyện Lạc Dương",
+    "code": "675",
+    "codeName": "huyen_lac_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "28b2e9b1-5c82-4d47-ae31-4bc900e677be",
+    "name": "Huyện Lâm Hà",
+    "code": "676",
+    "codeName": "huyen_lam_ha",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "26a73edb-6146-4476-9172-b6fc81f65f62",
+    "name": "Huyện Đơn Dương",
+    "code": "677",
+    "codeName": "huyen_don_duong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "ebcd2030-7a66-4fe9-9792-5543f75b5db1",
+    "name": "Huyện Đức Trọng",
+    "code": "678",
+    "codeName": "huyen_duc_trong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "6291bf32-04c7-4d3e-885a-7a3411213445",
+    "name": "Huyện Di Linh",
+    "code": "679",
+    "codeName": "huyen_di_linh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "3b7fd274-156b-4a16-8c06-c0c367475605",
+    "name": "Huyện Bảo Lâm",
+    "code": "680",
+    "codeName": "huyen_bao_lam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "cbd76f95-7f44-4d78-a840-c0096c130a98",
+    "name": "Huyện Đạ Huoai",
+    "code": "682",
+    "codeName": "huyen_da_huoai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "0ceaff02-597f-4ef2-a18e-dbabaa7055b4"
+  },
+  {
+    "id": "9b3eecf1-b38d-4081-b21f-2a67cea36348",
+    "name": "Thị xã Phước Long",
+    "code": "688",
+    "codeName": "thi_xa_phuoc_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "4d750bfc-b8e4-4972-8552-2ffe19b7a923",
+    "name": "Thành phố Đồng Xoài",
+    "code": "689",
+    "codeName": "thanh_pho_dong_xoai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "5da49709-d7ae-45f4-b128-bbe0a4b2fb4e",
+    "name": "Thị xã Bình Long",
+    "code": "690",
+    "codeName": "thi_xa_binh_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "b942c7ac-f10b-418e-9f9b-8f30b11b4753",
+    "name": "Huyện Bù Gia Mập",
+    "code": "691",
+    "codeName": "huyen_bu_gia_map",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "960b8dcd-825e-4541-9c1c-999842e3f83c",
+    "name": "Huyện Lộc Ninh",
+    "code": "692",
+    "codeName": "huyen_loc_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "dc36f812-b71d-4062-858c-a4836651683c",
+    "name": "Huyện Bù Đốp",
+    "code": "693",
+    "codeName": "huyen_bu_dop",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "e39eb7d9-3bea-4a95-87ac-c92c2935be0e",
+    "name": "Huyện Hớn Quản",
+    "code": "694",
+    "codeName": "huyen_hon_quan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "533c457a-795b-43b0-b685-f7c78ccd5ee8",
+    "name": "Huyện Đồng Phú",
+    "code": "695",
+    "codeName": "huyen_dong_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "7ba5f985-8627-4437-81b8-a6b4766697eb",
+    "name": "Huyện Bù Đăng",
+    "code": "696",
+    "codeName": "huyen_bu_dang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "f65bccd1-3ad6-414e-89cb-1cfa169f3ddc",
+    "name": "Thị xã Chơn Thành",
+    "code": "697",
+    "codeName": "thi_xa_chon_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "03542c08-1eb1-4a0f-8b14-24850998535d",
+    "name": "Huyện Phú Riềng",
+    "code": "698",
+    "codeName": "huyen_phu_rieng",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "6fae1648-66dc-4091-9042-b143f00d8895"
+  },
+  {
+    "id": "ce808ba4-ccd5-40b4-b20c-2d0d776718b2",
+    "name": "Thành phố Tây Ninh",
+    "code": "703",
+    "codeName": "thanh_pho_tay_ninh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "37a4897e-2bc0-45bc-9da2-b4ebd995206f",
+    "name": "Huyện Tân Biên",
+    "code": "705",
+    "codeName": "huyen_tan_bien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "f9303788-9faa-40f7-b26d-550fa16ef6ae",
+    "name": "Huyện Tân Châu",
+    "code": "706",
+    "codeName": "huyen_tan_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "fabb27f5-67cc-4367-b9f5-544d5752f46f",
+    "name": "Huyện Dương Minh Châu",
+    "code": "707",
+    "codeName": "huyen_duong_minh_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "048fd1e1-f31d-4f06-9010-f9688b34993d",
+    "name": "Huyện Châu Thành",
+    "code": "708",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "a473590f-a739-484f-bde5-e03c3d41c2f7",
+    "name": "Thị xã Hòa Thành",
+    "code": "709",
+    "codeName": "thi_xa_hoa_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "5dcc0aec-0d59-4d9b-86e9-9153084a9fa5",
+    "name": "Huyện Gò Dầu",
+    "code": "710",
+    "codeName": "huyen_go_dau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "945335a4-d343-4324-8082-5ac8c2f98d18",
+    "name": "Huyện Bến Cầu",
+    "code": "711",
+    "codeName": "huyen_ben_cau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "ce40aa03-9316-490f-afb0-6ffe533f9175",
+    "name": "Thị xã Trảng Bàng",
+    "code": "712",
+    "codeName": "thi_xa_trang_bang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f991dd1e-7aa2-4a17-bd22-b65b43683251"
+  },
+  {
+    "id": "bf42f67c-2158-45b5-ae2c-901d203b4f7c",
+    "name": "Thành phố Thủ Dầu Một",
+    "code": "718",
+    "codeName": "thanh_pho_thu_dau_mot",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "de90b8b6-46cd-46f5-88d2-b097d7cc49b4",
+    "name": "Huyện Bàu Bàng",
+    "code": "719",
+    "codeName": "huyen_bau_bang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "cc48a413-d61f-4dac-a8d6-2105214904cb",
+    "name": "Huyện Dầu Tiếng",
+    "code": "720",
+    "codeName": "huyen_dau_tieng",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "d875726d-afb4-41db-a9d3-3f227159156a",
+    "name": "Thành phố Bến Cát",
+    "code": "721",
+    "codeName": "thanh_pho_ben_cat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "d5242933-005f-44b3-b00d-fedaf998bf38",
+    "name": "Huyện Phú Giáo",
+    "code": "722",
+    "codeName": "huyen_phu_giao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "9db5b47d-9a92-42c1-adb8-fe05d8b341cb",
+    "name": "Thành phố Tân Uyên",
+    "code": "723",
+    "codeName": "thanh_pho_tan_uyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "6442de6e-e574-4bda-927a-ed7b0ab33006",
+    "name": "Thành phố Dĩ An",
+    "code": "724",
+    "codeName": "thanh_pho_di_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "cc1bd174-badc-4ddf-afa6-d73d0e4814a7",
+    "name": "Thành phố Thuận An",
+    "code": "725",
+    "codeName": "thanh_pho_thuan_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "36eb424e-1858-4ce3-a0ac-3847f0a32de5",
+    "name": "Huyện Bắc Tân Uyên",
+    "code": "726",
+    "codeName": "huyen_bac_tan_uyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a9d0f649-e52a-4861-9a38-e838aadd68ac"
+  },
+  {
+    "id": "117362e8-2f0a-4cbd-a4f6-adce67b0f0e3",
+    "name": "Thành phố Biên Hòa",
+    "code": "731",
+    "codeName": "thanh_pho_bien_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "5d55c59a-71ec-4145-aedb-607b4bc161be",
+    "name": "Thành phố Long Khánh",
+    "code": "732",
+    "codeName": "thanh_pho_long_khanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "633b5b34-2637-41d3-80e1-0ed5f62f4af4",
+    "name": "Huyện Tân Phú",
+    "code": "734",
+    "codeName": "huyen_tan_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "41dfccf6-ebbc-4942-be25-fbb860c11489",
+    "name": "Huyện Vĩnh Cửu",
+    "code": "735",
+    "codeName": "huyen_vinh_cuu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "71bc0346-5e87-434d-bb91-04b7e862b97d",
+    "name": "Huyện Định Quán",
+    "code": "736",
+    "codeName": "huyen_dinh_quan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "f8568463-b87a-4be0-9122-cea018ae3508",
+    "name": "Huyện Trảng Bom",
+    "code": "737",
+    "codeName": "huyen_trang_bom",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "3401d6e7-826f-458b-8377-b85135d450d5",
+    "name": "Huyện Thống Nhất",
+    "code": "738",
+    "codeName": "huyen_thong_nhat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "2d9695da-acc2-49d0-b936-47b9809847f6",
+    "name": "Huyện Cẩm Mỹ",
+    "code": "739",
+    "codeName": "huyen_cam_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "10c5ad8b-aa22-4836-9ad1-a33d14ec6c99",
+    "name": "Huyện Long Thành",
+    "code": "740",
+    "codeName": "huyen_long_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "4d4dc6e2-cf24-4d55-86ec-312c8919ef96",
+    "name": "Huyện Xuân Lộc",
+    "code": "741",
+    "codeName": "huyen_xuan_loc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "36176879-1226-488a-a31f-f840251c0095",
+    "name": "Huyện Nhơn Trạch",
+    "code": "742",
+    "codeName": "huyen_nhon_trach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "17e1ab39-4407-4339-a348-a493b1f9c595"
+  },
+  {
+    "id": "3aae178a-3575-4010-9141-14c8a191bde4",
+    "name": "Thành phố Vũng Tàu",
+    "code": "747",
+    "codeName": "thanh_pho_vung_tau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "1d004baf-c121-40d9-9b46-177e2e83b5ed",
+    "name": "Thành phố Bà Rịa",
+    "code": "748",
+    "codeName": "thanh_pho_ba_ria",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "7ae61bcc-1c8f-4650-aebe-95abc708db78",
+    "name": "Huyện Châu Đức",
+    "code": "750",
+    "codeName": "huyen_chau_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "d438bc06-38ad-4912-b2bb-23d01b8f7234",
+    "name": "Huyện Xuyên Mộc",
+    "code": "751",
+    "codeName": "huyen_xuyen_moc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "bae718b1-9eee-4c68-9205-2a105a3c5282",
+    "name": "Huyện Long Đất",
+    "code": "753",
+    "codeName": "huyen_long_dat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "8724eb0f-527a-4ef6-9352-16f4adad0a6f",
+    "name": "Thị xã Phú Mỹ",
+    "code": "754",
+    "codeName": "thi_xa_phu_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "2a5f717d-d830-4082-88be-730566ca7b8b",
+    "name": "Huyện Côn Đảo",
+    "code": "755",
+    "codeName": "huyen_con_dao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c41f14cd-e949-4e78-8fa7-b34a42429a08"
+  },
+  {
+    "id": "31d440ce-91ab-42f6-9762-cf58b6ae4269",
+    "name": "Quận 1",
+    "code": "760",
+    "codeName": "quan_1",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "fa7a1b64-e3d5-4268-b352-18ee53cedba2",
+    "name": "Quận 12",
+    "code": "761",
+    "codeName": "quan_12",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "248167b5-adee-4f56-b853-689e0c62fc1a",
+    "name": "Quận Gò Vấp",
+    "code": "764",
+    "codeName": "quan_go_vap",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "071f047c-1803-4128-a5b8-a7b5b658d4fc",
+    "name": "Quận Bình Thạnh",
+    "code": "765",
+    "codeName": "quan_binh_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "3fb1f7a1-283c-45b2-92a0-a11568e975d6",
+    "name": "Quận Tân Bình",
+    "code": "766",
+    "codeName": "quan_tan_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "b06dc817-7b80-4b6f-8b19-c9832dbb5112",
+    "name": "Quận Tân Phú",
+    "code": "767",
+    "codeName": "quan_tan_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "5d39c632-f40d-458d-ac71-a146b5f704df",
+    "name": "Quận Phú Nhuận",
+    "code": "768",
+    "codeName": "quan_phu_nhuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "e8ef22ef-115b-4480-a71f-9d0a7e72275c",
+    "name": "Thành phố Thủ Đức",
+    "code": "769",
+    "codeName": "thanh_pho_thu_duc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "758b030d-ab77-464e-81cf-34bf7ef69550",
+    "name": "Quận 3",
+    "code": "770",
+    "codeName": "quan_3",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "c8408e57-100c-4257-a628-ea275dfbb2c1",
+    "name": "Quận 10",
+    "code": "771",
+    "codeName": "quan_10",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "17d10d22-9989-45fe-bc2b-270354c5b118",
+    "name": "Quận 11",
+    "code": "772",
+    "codeName": "quan_11",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "9b009474-2cbd-45b8-af5d-ecf10c2f51da",
+    "name": "Quận 4",
+    "code": "773",
+    "codeName": "quan_4",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "d97d34ec-97a8-46cb-96cb-8424f79d423a",
+    "name": "Quận 5",
+    "code": "774",
+    "codeName": "quan_5",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "1d96ece2-c0cb-4077-a79c-89bd3b744238",
+    "name": "Quận 6",
+    "code": "775",
+    "codeName": "quan_6",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "b7dca879-2d6f-4fa2-b321-cfb32506afb0",
+    "name": "Quận 8",
+    "code": "776",
+    "codeName": "quan_8",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "35bbceed-6b2b-4fdc-8afc-7a2ef2c9e40b",
+    "name": "Quận Bình Tân",
+    "code": "777",
+    "codeName": "quan_binh_tan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "60effcf8-44dd-487e-9774-4619cfb4ad2e",
+    "name": "Quận 7",
+    "code": "778",
+    "codeName": "quan_7",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "3b438050-462b-47d9-af8d-92e090f0bd50",
+    "name": "Huyện Củ Chi",
+    "code": "783",
+    "codeName": "huyen_cu_chi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "08eba53e-2733-48a5-bf05-4856894d8328",
+    "name": "Huyện Hóc Môn",
+    "code": "784",
+    "codeName": "huyen_hoc_mon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "0cd627e1-0794-47e8-83b8-8edd36a2738d",
+    "name": "Huyện Bình Chánh",
+    "code": "785",
+    "codeName": "huyen_binh_chanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "8132015d-c594-484c-8a90-0dc07b65bfe0",
+    "name": "Huyện Nhà Bè",
+    "code": "786",
+    "codeName": "huyen_nha_be",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "7ffd40b8-0724-42c2-b0c4-3ab22e3607b2",
+    "name": "Huyện Cần Giờ",
+    "code": "787",
+    "codeName": "huyen_can_gio",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e80cd008-8875-47e4-b263-47dc289d1af4"
+  },
+  {
+    "id": "cfa5ae04-6d62-4f7e-a98b-f7fea3fc68d1",
+    "name": "Thành phố Tân An",
+    "code": "794",
+    "codeName": "thanh_pho_tan_an",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "d7856316-8f0b-4cc0-a671-194f11e04214",
+    "name": "Thị xã Kiến Tường",
+    "code": "795",
+    "codeName": "thi_xa_kien_tuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "a38c82f9-2bbb-4116-b344-39ee56b36d08",
+    "name": "Huyện Tân Hưng",
+    "code": "796",
+    "codeName": "huyen_tan_hung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "a522fe0b-66d6-4cc5-bada-1469f5400aab",
+    "name": "Huyện Vĩnh Hưng",
+    "code": "797",
+    "codeName": "huyen_vinh_hung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "aa05d978-abfe-4ca2-90fe-a9b6e4cc0217",
+    "name": "Huyện Mộc Hóa",
+    "code": "798",
+    "codeName": "huyen_moc_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "122ff0cf-2c26-488b-81fa-18e13bf6917f",
+    "name": "Huyện Tân Thạnh",
+    "code": "799",
+    "codeName": "huyen_tan_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "73f3e562-286d-466c-a847-e18db2b7bdab",
+    "name": "Huyện Thạnh Hóa",
+    "code": "800",
+    "codeName": "huyen_thanh_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "2c822cae-bf6e-4db8-8a86-0fb935baadcb",
+    "name": "Huyện Đức Huệ",
+    "code": "801",
+    "codeName": "huyen_duc_hue",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "e104346d-3ea8-4f93-b431-63cc9db87cc4",
+    "name": "Huyện Đức Hòa",
+    "code": "802",
+    "codeName": "huyen_duc_hoa",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "b617e54d-277a-4559-8354-c04cb648af9b",
+    "name": "Huyện Bến Lức",
+    "code": "803",
+    "codeName": "huyen_ben_luc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "622e217d-0329-4164-9002-319a42960272",
+    "name": "Huyện Thủ Thừa",
+    "code": "804",
+    "codeName": "huyen_thu_thua",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "4af644fb-2096-4f9d-bee0-2ca7b4bd286d",
+    "name": "Huyện Tân Trụ",
+    "code": "805",
+    "codeName": "huyen_tan_tru",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "9de80a1c-333f-4f3b-9153-94cc4b282765",
+    "name": "Huyện Cần Đước",
+    "code": "806",
+    "codeName": "huyen_can_duoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "fb9e947a-68d3-4d14-9ba9-3128b8a851ec",
+    "name": "Huyện Cần Giuộc",
+    "code": "807",
+    "codeName": "huyen_can_giuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "5d9b99e8-b3cc-40a8-bf7d-e5e762027b36",
+    "name": "Huyện Châu Thành",
+    "code": "808",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "c148376d-2abd-40b7-a511-aaa02e3569bd"
+  },
+  {
+    "id": "8bbefc70-5a0e-4d20-bfe8-913ec581c914",
+    "name": "Thành phố Mỹ Tho",
+    "code": "815",
+    "codeName": "thanh_pho_my_tho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "0d9a7e5a-84ea-46a0-a699-c1157e22b52f",
+    "name": "Thành phố Gò Công",
+    "code": "816",
+    "codeName": "thanh_pho_go_cong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "e8a342b8-4648-4750-bbb8-d742c53ef027",
+    "name": "Thị xã Cai Lậy",
+    "code": "817",
+    "codeName": "thi_xa_cai_lay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "67adb019-b718-49ef-843e-e54ec521884c",
+    "name": "Huyện Tân Phước",
+    "code": "818",
+    "codeName": "huyen_tan_phuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "23448c1e-2d52-4710-a224-2ad5363a8e5b",
+    "name": "Huyện Cái Bè",
+    "code": "819",
+    "codeName": "huyen_cai_be",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "aea69a23-efb7-4ab3-aa89-00e9f449c754",
+    "name": "Huyện Cai Lậy",
+    "code": "820",
+    "codeName": "huyen_cai_lay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "1c3cacda-5983-4b77-90d7-2656d1a656c1",
+    "name": "Huyện Châu Thành",
+    "code": "821",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "17889900-55df-4501-8c16-cfc53127d01e",
+    "name": "Huyện Chợ Gạo",
+    "code": "822",
+    "codeName": "huyen_cho_gao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "0404b33e-0578-4e06-93ac-4dd488aff9bd",
+    "name": "Huyện Gò Công Tây",
+    "code": "823",
+    "codeName": "huyen_go_cong_tay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "d3d6c078-dd8d-4e00-9166-5bbe6ddadfee",
+    "name": "Huyện Gò Công Đông",
+    "code": "824",
+    "codeName": "huyen_go_cong_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "350b0328-7a47-4cec-9a2f-dc19d1461a8a",
+    "name": "Huyện Tân Phú Đông",
+    "code": "825",
+    "codeName": "huyen_tan_phu_dong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "1d13f93f-130a-4259-bb92-a6e1cbdc5963"
+  },
+  {
+    "id": "0c18bc4f-0322-4d3f-b28a-7d6a7b0b75b0",
+    "name": "Thành phố Bến Tre",
+    "code": "829",
+    "codeName": "thanh_pho_ben_tre",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "239c7f4d-9b17-406a-a909-ee70f4b8479f",
+    "name": "Huyện Châu Thành",
+    "code": "831",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "6e3d9a26-0a2d-4a30-b185-a8c825059061",
+    "name": "Huyện Chợ Lách",
+    "code": "832",
+    "codeName": "huyen_cho_lach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "7e8e620f-48b9-4708-99a3-0105fc8b92f1",
+    "name": "Huyện Mỏ Cày Nam",
+    "code": "833",
+    "codeName": "huyen_mo_cay_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "73071df2-19e3-4cae-97d1-e45553f20702",
+    "name": "Huyện Giồng Trôm",
+    "code": "834",
+    "codeName": "huyen_giong_trom",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "1f6d4ecb-7c1f-4f1c-ac94-44bfbb1df30d",
+    "name": "Huyện Bình Đại",
+    "code": "835",
+    "codeName": "huyen_binh_dai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "a391da5f-d6bc-436c-a7ec-1905c945d66e",
+    "name": "Huyện Ba Tri",
+    "code": "836",
+    "codeName": "huyen_ba_tri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "2cecf9ec-f616-4f66-a048-70270d0e5f37",
+    "name": "Huyện Thạnh Phú",
+    "code": "837",
+    "codeName": "huyen_thanh_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "4ff08686-ce59-4469-b150-57777ef48e8e",
+    "name": "Huyện Mỏ Cày Bắc",
+    "code": "838",
+    "codeName": "huyen_mo_cay_bac",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "16e3893f-5faf-4ee5-b01b-0fc5b44a01ae"
+  },
+  {
+    "id": "29c63655-3de0-4c87-b22b-8202a406be3a",
+    "name": "Thành phố Trà Vinh",
+    "code": "842",
+    "codeName": "thanh_pho_tra_vinh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "cb056f0e-44d6-42b1-9aa7-d431ddcfffb3",
+    "name": "Huyện Càng Long",
+    "code": "844",
+    "codeName": "huyen_cang_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "e2219c7a-438a-4901-869b-6b3222e7b470",
+    "name": "Huyện Cầu Kè",
+    "code": "845",
+    "codeName": "huyen_cau_ke",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "83266b76-30df-4cf0-a1d9-8aaf93f2a1f0",
+    "name": "Huyện Tiểu Cần",
+    "code": "846",
+    "codeName": "huyen_tieu_can",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "fec57f97-a0bf-4fdc-b396-7ae5124d02a8",
+    "name": "Huyện Châu Thành",
+    "code": "847",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "003d6837-2f8e-4013-af5c-7b21a886b7fb",
+    "name": "Huyện Cầu Ngang",
+    "code": "848",
+    "codeName": "huyen_cau_ngang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "040e67af-32ab-4944-a298-bb2f15614ec0",
+    "name": "Huyện Trà Cú",
+    "code": "849",
+    "codeName": "huyen_tra_cu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "c4f794a7-0cf0-4899-bb4f-e3aee5ae08bd",
+    "name": "Huyện Duyên Hải",
+    "code": "850",
+    "codeName": "huyen_duyen_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "dab2c861-14d9-4535-9fa0-a8007fa4f16e",
+    "name": "Thị xã Duyên Hải",
+    "code": "851",
+    "codeName": "thi_xa_duyen_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5fdde3b-f289-42d5-a1cf-ffe806d62986"
+  },
+  {
+    "id": "eec39fab-c14b-401b-9a05-db0c6e43bfa6",
+    "name": "Thành phố Vĩnh Long",
+    "code": "855",
+    "codeName": "thanh_pho_vinh_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "b9ec49d9-e89f-4f30-a349-0531f8bf1b0a",
+    "name": "Huyện Long Hồ",
+    "code": "857",
+    "codeName": "huyen_long_ho",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "84f00f54-1857-4a90-a7c1-ef07e2208451",
+    "name": "Huyện Mang Thít",
+    "code": "858",
+    "codeName": "huyen_mang_thit",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "75c17399-0c83-4df5-8475-20b95938b086",
+    "name": "Huyện Vũng Liêm",
+    "code": "859",
+    "codeName": "huyen_vung_liem",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "618621e7-f3f5-4dae-91d6-5b2339aed18e",
+    "name": "Huyện Tam Bình",
+    "code": "860",
+    "codeName": "huyen_tam_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "68a895fc-cf85-45d5-a13b-645d67d4b0e1",
+    "name": "Thị xã Bình Minh",
+    "code": "861",
+    "codeName": "thi_xa_binh_minh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "e864cc7e-7a20-499a-bdf1-3717bb92932f",
+    "name": "Huyện Trà Ôn",
+    "code": "862",
+    "codeName": "huyen_tra_on",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "e0b7e9b5-609b-4ac5-95a3-bb772529ce25",
+    "name": "Huyện Bình Tân",
+    "code": "863",
+    "codeName": "huyen_binh_tan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "73c03e0d-8720-4d11-9239-42b84378b177"
+  },
+  {
+    "id": "1884c232-74e2-4879-a872-73e3421460a5",
+    "name": "Thành phố Cao Lãnh",
+    "code": "866",
+    "codeName": "thanh_pho_cao_lanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "5e5826e7-4c96-4f5b-a94c-c648a18a953f",
+    "name": "Thành phố Sa Đéc",
+    "code": "867",
+    "codeName": "thanh_pho_sa_dec",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "249a539f-797b-48e7-8639-ed726d559563",
+    "name": "Thành phố Hồng Ngự",
+    "code": "868",
+    "codeName": "thanh_pho_hong_ngu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "2799d901-1ff9-4c6f-84d4-c7a24ed9912f",
+    "name": "Huyện Tân Hồng",
+    "code": "869",
+    "codeName": "huyen_tan_hong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "434f2bb6-28a9-4367-8525-bcfb857f1cc2",
+    "name": "Huyện Hồng Ngự",
+    "code": "870",
+    "codeName": "huyen_hong_ngu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "b3fd76fb-c979-4cce-85bf-8ea62bab5012",
+    "name": "Huyện Tam Nông",
+    "code": "871",
+    "codeName": "huyen_tam_nong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "56f5f8d8-9c35-426b-a468-b23afdf8c6e7",
+    "name": "Huyện Tháp Mười",
+    "code": "872",
+    "codeName": "huyen_thap_muoi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "876ed2d2-840f-44db-99d0-19e1834da1b3",
+    "name": "Huyện Cao Lãnh",
+    "code": "873",
+    "codeName": "huyen_cao_lanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "0a3e5707-ac15-48c3-99ee-3ab4870b0d8c",
+    "name": "Huyện Thanh Bình",
+    "code": "874",
+    "codeName": "huyen_thanh_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "bc977664-b1d4-485d-be68-75b80bd618e0",
+    "name": "Huyện Lấp Vò",
+    "code": "875",
+    "codeName": "huyen_lap_vo",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "18f5bcf6-260c-4622-badf-569f05411cd6",
+    "name": "Huyện Lai Vung",
+    "code": "876",
+    "codeName": "huyen_lai_vung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "0ae716ea-618b-4625-9fdb-5a6051b42fdb",
+    "name": "Huyện Châu Thành",
+    "code": "877",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "a2ceff77-47dd-4c0a-ae17-fd0016f2e79d"
+  },
+  {
+    "id": "112fcd41-61c9-4e6b-9ef3-2e29696981a3",
+    "name": "Thành phố Long Xuyên",
+    "code": "883",
+    "codeName": "thanh_pho_long_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "fbc149d1-12c7-4dba-a67a-68aff07d1668",
+    "name": "Thành phố Châu Đốc",
+    "code": "884",
+    "codeName": "thanh_pho_chau_doc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "c85b5478-2c12-4b4a-a0f3-2da393180ef4",
+    "name": "Huyện An Phú",
+    "code": "886",
+    "codeName": "huyen_an_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "8b987bda-4a40-4536-a46a-83aa464ad7f4",
+    "name": "Thị xã Tân Châu",
+    "code": "887",
+    "codeName": "thi_xa_tan_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "6eb05f1c-dfe1-4d86-9ab9-d941e95240c5",
+    "name": "Huyện Phú Tân",
+    "code": "888",
+    "codeName": "huyen_phu_tan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "0a757923-c834-44d7-aca6-565d114102e7",
+    "name": "Huyện Châu Phú",
+    "code": "889",
+    "codeName": "huyen_chau_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "8d5ee87d-6f58-4971-a185-cec44b56308a",
+    "name": "Thị xã Tịnh Biên",
+    "code": "890",
+    "codeName": "thi_xa_tinh_bien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "fd7239c2-1231-48db-a7f2-2ad26bcb7a1b",
+    "name": "Huyện Tri Tôn",
+    "code": "891",
+    "codeName": "huyen_tri_ton",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "a5f4aed0-e848-412c-bb57-701c3ac76c53",
+    "name": "Huyện Châu Thành",
+    "code": "892",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "62a74d35-a6e8-4332-ada6-a1430c9a5e99",
+    "name": "Huyện Chợ Mới",
+    "code": "893",
+    "codeName": "huyen_cho_moi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "4e27a1ac-ac8d-4422-b47c-bf8d32bed2e0",
+    "name": "Huyện Thoại Sơn",
+    "code": "894",
+    "codeName": "huyen_thoai_son",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "9b2b8636-814f-44df-b586-7008dd55f33b"
+  },
+  {
+    "id": "460d2d1b-e700-4ee2-94fd-b63054cd9d47",
+    "name": "Thành phố Rạch Giá",
+    "code": "899",
+    "codeName": "thanh_pho_rach_gia",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "35636d0e-2ea0-4767-a4d0-db07f06cefe6",
+    "name": "Thành phố Hà Tiên",
+    "code": "900",
+    "codeName": "thanh_pho_ha_tien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "c27e2912-6f41-4f67-ac7a-f1eb08ecb0fa",
+    "name": "Huyện Kiên Lương",
+    "code": "902",
+    "codeName": "huyen_kien_luong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "2099d2b1-b318-4043-80ca-90aded51a210",
+    "name": "Huyện Hòn Đất",
+    "code": "903",
+    "codeName": "huyen_hon_dat",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "156f6bd1-2ea1-4db8-803b-ffb30431a938",
+    "name": "Huyện Tân Hiệp",
+    "code": "904",
+    "codeName": "huyen_tan_hiep",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "c7826e69-df84-473e-aaad-5304fb99fb60",
+    "name": "Huyện Châu Thành",
+    "code": "905",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "9338f060-fb08-41d1-9cd7-faffdbc2f317",
+    "name": "Huyện Giồng Riềng",
+    "code": "906",
+    "codeName": "huyen_giong_rieng",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "4c821615-ba41-4a44-972f-187f3585019d",
+    "name": "Huyện Gò Quao",
+    "code": "907",
+    "codeName": "huyen_go_quao",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "823f2754-e557-41f4-911f-6b80ee7fed51",
+    "name": "Huyện An Biên",
+    "code": "908",
+    "codeName": "huyen_an_bien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "9d7652bc-19f2-403b-aa5b-8508be60331d",
+    "name": "Huyện An Minh",
+    "code": "909",
+    "codeName": "huyen_an_minh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "fc031c94-2f94-414b-86ff-062f5f36f4ff",
+    "name": "Huyện Vĩnh Thuận",
+    "code": "910",
+    "codeName": "huyen_vinh_thuan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "c315eaad-5d1d-47b4-bc28-453f429e5ea3",
+    "name": "Thành phố Phú Quốc",
+    "code": "911",
+    "codeName": "thanh_pho_phu_quoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "11bfd107-f27e-4c69-b261-c3510c740cc6",
+    "name": "Huyện Kiên Hải",
+    "code": "912",
+    "codeName": "huyen_kien_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "dae2bbed-e976-40ec-8259-67bdd295553f",
+    "name": "Huyện U Minh Thượng",
+    "code": "913",
+    "codeName": "huyen_u_minh_thuong",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "411b3936-a288-4211-b259-44c221f5217d",
+    "name": "Huyện Giang Thành",
+    "code": "914",
+    "codeName": "huyen_giang_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "af5a448c-6fd6-4817-b20d-9677bedf5bdf"
+  },
+  {
+    "id": "7fc4ffa7-4fea-4a61-99b6-22b9b0253494",
+    "name": "Quận Ninh Kiều",
+    "code": "916",
+    "codeName": "quan_ninh_kieu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "a1160893-4a60-4e57-ab74-814d2d5f51bc",
+    "name": "Quận Ô Môn",
+    "code": "917",
+    "codeName": "quan_o_mon",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "2f542e64-f1fa-4af1-a7da-6ad689a5bf09",
+    "name": "Quận Bình Thuỷ",
+    "code": "918",
+    "codeName": "quan_binh_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "58065e65-ac74-406b-848b-5e9a605aaa00",
+    "name": "Quận Cái Răng",
+    "code": "919",
+    "codeName": "quan_cai_rang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "818d9cf5-81d5-4224-a84a-162e084354f8",
+    "name": "Quận Thốt Nốt",
+    "code": "923",
+    "codeName": "quan_thot_not",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "b843fda3-1f2d-45fa-bd7f-be01fd75b7e4",
+    "name": "Huyện Vĩnh Thạnh",
+    "code": "924",
+    "codeName": "huyen_vinh_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "d2f921e9-743d-46bb-b366-d9ebea591cee",
+    "name": "Huyện Cờ Đỏ",
+    "code": "925",
+    "codeName": "huyen_co_do",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "7479c1c4-4111-4700-82d5-59b1744e0791",
+    "name": "Huyện Phong Điền",
+    "code": "926",
+    "codeName": "huyen_phong_dien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "679df58d-5811-4ad0-b50d-b85cf45b1781",
+    "name": "Huyện Thới Lai",
+    "code": "927",
+    "codeName": "huyen_thoi_lai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e941517f-814c-4a18-9a8a-b3399a5ae75a"
+  },
+  {
+    "id": "a3381a2f-beef-4366-a387-2c7f6abfa622",
+    "name": "Thành phố Vị Thanh",
+    "code": "930",
+    "codeName": "thanh_pho_vi_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "828d0bf1-685c-4888-8242-197781196dcc",
+    "name": "Thành phố Ngã Bảy",
+    "code": "931",
+    "codeName": "thanh_pho_nga_bay",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "550bf448-ae97-43a3-9737-d80ca19bd294",
+    "name": "Huyện Châu Thành A",
+    "code": "932",
+    "codeName": "huyen_chau_thanh_a",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "1c404b0b-7f6c-4b32-9426-8af4a53298d3",
+    "name": "Huyện Châu Thành",
+    "code": "933",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "1a431c28-96dc-490e-810e-c2b55ae58bd6",
+    "name": "Huyện Phụng Hiệp",
+    "code": "934",
+    "codeName": "huyen_phung_hiep",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "fe2aca80-6309-476a-93db-509332425e24",
+    "name": "Huyện Vị Thuỷ",
+    "code": "935",
+    "codeName": "huyen_vi_thuy",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "6297f55f-9d30-4582-a46d-4d0e98418104",
+    "name": "Huyện Long Mỹ",
+    "code": "936",
+    "codeName": "huyen_long_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "4df6c456-7af9-4af0-84da-bb487c38f475",
+    "name": "Thị xã Long Mỹ",
+    "code": "937",
+    "codeName": "thi_xa_long_my",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f5f10c9c-ea56-497f-b8f6-6b0ec1225a51"
+  },
+  {
+    "id": "f1bfd903-1821-4a9e-8066-4ae637b51393",
+    "name": "Thành phố Sóc Trăng",
+    "code": "941",
+    "codeName": "thanh_pho_soc_trang",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "497831a9-b5f0-41a2-864d-1eb2c9f140ca",
+    "name": "Huyện Châu Thành",
+    "code": "942",
+    "codeName": "huyen_chau_thanh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "83b385ca-0027-4302-8a3c-d43b5c65e010",
+    "name": "Huyện Kế Sách",
+    "code": "943",
+    "codeName": "huyen_ke_sach",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "b79acbd6-1fc9-4942-9b8d-2fc97ab0bbc9",
+    "name": "Huyện Mỹ Tú",
+    "code": "944",
+    "codeName": "huyen_my_tu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "ca15dea9-f0d9-47f4-83fe-1d4afd99a51c",
+    "name": "Huyện Cù Lao Dung",
+    "code": "945",
+    "codeName": "huyen_cu_lao_dung",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "bfa51bbf-5bbe-4c3f-b63e-68a5ef5382a2",
+    "name": "Huyện Long Phú",
+    "code": "946",
+    "codeName": "huyen_long_phu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "3c212be8-0302-40d1-a881-8d22d769ac8f",
+    "name": "Huyện Mỹ Xuyên",
+    "code": "947",
+    "codeName": "huyen_my_xuyen",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "b144d1be-5907-468c-b8cc-24d0c869b46f",
+    "name": "Thị xã Ngã Năm",
+    "code": "948",
+    "codeName": "thi_xa_nga_nam",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "645857d4-a0bd-4a31-b9af-cd003c777bab",
+    "name": "Huyện Thạnh Trị",
+    "code": "949",
+    "codeName": "huyen_thanh_tri",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "44b4a865-b7c1-480c-bc14-aae2366eae83",
+    "name": "Thị xã Vĩnh Châu",
+    "code": "950",
+    "codeName": "thi_xa_vinh_chau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "f9696ce1-e7fc-4726-933a-30818cef0fbe",
+    "name": "Huyện Trần Đề",
+    "code": "951",
+    "codeName": "huyen_tran_de",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "e7e17950-2121-4c0e-83ec-8562828db805"
+  },
+  {
+    "id": "62536a34-831a-4ef2-9b1d-07fb61363f96",
+    "name": "Thành phố Bạc Liêu",
+    "code": "954",
+    "codeName": "thanh_pho_bac_lieu",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "ebbe9d8d-c3e7-49e8-a90a-557bd6242d44",
+    "name": "Huyện Hồng Dân",
+    "code": "956",
+    "codeName": "huyen_hong_dan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "b593dc5d-9553-41b7-8aac-12cd3f0383fd",
+    "name": "Huyện Phước Long",
+    "code": "957",
+    "codeName": "huyen_phuoc_long",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "ebc77d01-50ad-4511-b656-c9ab833d91a0",
+    "name": "Huyện Vĩnh Lợi",
+    "code": "958",
+    "codeName": "huyen_vinh_loi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "7913c63c-93ea-439d-a09e-d7b1c5c08818",
+    "name": "Thị xã Giá Rai",
+    "code": "959",
+    "codeName": "thi_xa_gia_rai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "e962fe61-936a-4df9-8051-f3eaffb33098",
+    "name": "Huyện Đông Hải",
+    "code": "960",
+    "codeName": "huyen_dong_hai",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "5b03d73f-6b9d-448c-bb4d-c8805181ee4c",
+    "name": "Huyện Hoà Bình",
+    "code": "961",
+    "codeName": "huyen_hoa_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "f27b73b4-241b-4bbc-b775-290184dc1d1d"
+  },
+  {
+    "id": "6de0cd58-e515-4967-87ca-a3b0fa1a28c9",
+    "name": "Thành phố Cà Mau",
+    "code": "964",
+    "codeName": "thanh_pho_ca_mau",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "10286007-a287-4df1-bef9-9f9e39c602ad",
+    "name": "Huyện U Minh",
+    "code": "966",
+    "codeName": "huyen_u_minh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "542e52ea-537a-4112-bede-acb311923652",
+    "name": "Huyện Thới Bình",
+    "code": "967",
+    "codeName": "huyen_thoi_binh",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "13d298f9-afc9-47ee-b5e5-8b1d55193ac7",
+    "name": "Huyện Trần Văn Thời",
+    "code": "968",
+    "codeName": "huyen_tran_van_thoi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "89c71483-ece6-49df-9829-10b5122a317d",
+    "name": "Huyện Cái Nước",
+    "code": "969",
+    "codeName": "huyen_cai_nuoc",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "25f5360c-c6ed-4b7d-8c5d-b2de680dfe4a",
+    "name": "Huyện Đầm Dơi",
+    "code": "970",
+    "codeName": "huyen_dam_doi",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "cefb5130-29e0-4e41-b2a9-845d87cf2cfc",
+    "name": "Huyện Năm Căn",
+    "code": "971",
+    "codeName": "huyen_nam_can",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "95fad418-99cb-4482-92ab-7065722cb865",
+    "name": "Huyện Phú Tân",
+    "code": "972",
+    "codeName": "huyen_phu_tan",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  },
+  {
+    "id": "36545d1c-ac24-4caa-b87b-234867f51d50",
+    "name": "Huyện Ngọc Hiển",
+    "code": "973",
+    "codeName": "huyen_ngoc_hien",
+    "divisionType": "huyện",
+    "phoneCode": null,
+    "provinceId": "8b799621-1bfd-4b3a-a098-dfe23d0c7162"
+  }
+]
